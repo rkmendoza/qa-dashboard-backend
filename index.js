@@ -7,6 +7,7 @@ const testcasesRouter = require('./routes/testcases');
 const documentsRouter = require('./routes/documents');
 const jiraRouter = require('./routes/jira');
 const azureRouter = require('./routes/azure');
+const authRouter = require('./routes/auth');
 
 const app = express();
 
@@ -19,6 +20,7 @@ app.use('/api/testcases', testcasesRouter);
 app.use('/api/documents', documentsRouter);
 app.use('/api/jira', jiraRouter);
 app.use('/api/azure', azureRouter);
+app.use('/api/auth', authRouter);
 
 // Health check
 app.get('/api/health', (req, res) => {
