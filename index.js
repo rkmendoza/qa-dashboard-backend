@@ -1,0 +1,33 @@
+const express = require('express');
+const cors = require('cors');
+require('dotenv').config();
+
+const bugsRouter = require('./routes/bugs');
+const testcasesRouter = require('./routes/testcases');
+const documentsRouter = require('./routes/documents');
+const jiraRouter = require('./routes/jira');
+const azureRouter = require('./routes/azure');
+
+const app = express();
+
+app.use(cors());
+app.use(express.json());
+
+// Rutas
+app.use('/api/bugs', bugsRouter);
+app.use('/api/testcases', testcasesRouter);
+app.use('/api/documents', documentsRouter);
+app.use('/api/jira', jiraRouter);
+app.use('/api/azure', azureRouter);
+
+// Health check
+app.get('/api/health', (req, res) => {
+  res.json({ status: 'ok', timestamp: new Date().toISOString() });
+});
+
+app.use('/api/azure', azureRouter);
+
+const PORT = process.env.PORT || 3001;
+app.listen(PORT, () => {
+  console.log(`Servidor corriendo en puerto ${PORT}`);
+});
