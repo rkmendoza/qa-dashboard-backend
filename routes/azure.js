@@ -13,6 +13,18 @@ const azureAuth = () => ({
 const baseUrl = () =>
     `https://dev.azure.com/${process.env.AZURE_ORG}/${encodeURIComponent(process.env.AZURE_PROJECT)}`;
 
+const makeImageUrlsAbsolute = (html) => {
+    if (!html) return html
+    return html.replace(/(<img[^>]*src\s*=\s*["'])([^"']+)(["'])/gi, (match, prefix, src, suffix) => {
+        if (src.startsWith('data:')) return match
+        let absoluteSrc = src
+        if (src.startsWith('/')) {
+            absoluteSrc = `https://dev.azure.com${src}`
+        }
+        return `${prefix}/api/azure/attachment?url=${encodeURIComponent(absoluteSrc)}${suffix}`
+    })
+}
+
 // GET /api/azure/sync — trae items en Ready for QA y los guarda en Supabase
 //router.get('/sync', authMiddleware, async (req, res) => {
 
@@ -177,8 +189,8 @@ router.get('/detail/:id', async (req, res) => {
     res.json({
       id: `ADO-${rawId}`,
       title: fields['System.Title'],
-      description: fields['System.Description'] || '',
-      reprosteps: fields['Microsoft.VSTS.TCM.ReproSteps'] || '',
+      description: makeImageUrlsAbsolute(fields['System.Description'] || ''),
+      reprosteps: makeImageUrlsAbsolute(fields['Microsoft.VSTS.TCM.ReproSteps'] || ''),
       status: fields['System.State'],
       severity: fields['Microsoft.VSTS.Common.Severity'] || '',
       priority: fields['Microsoft.VSTS.Common.Priority'] || '',
@@ -189,7 +201,7 @@ router.get('/detail/:id', async (req, res) => {
       url: `https://dev.azure.com/${process.env.AZURE_ORG}/${encodeURIComponent(process.env.AZURE_PROJECT)}/_workitems/edit/${rawId}`,
       comments: commentsRes.data.comments?.map(c => ({
         id: c.id,
-        text: c.text,
+        text: makeImageUrlsAbsolute(c.text),
         author: c.createdBy?.displayName || 'Desconocido',
         date: c.createdDate
       })) || []
@@ -235,6 +247,27 @@ router.post('/comment/:id', async (req, res) => {
     res.json({ id: response.data.id, text: response.data.text })
   } catch (err) {
     res.status(500).json({ error: err.response?.data || err.message })
+  }
+})
+
+// GET /api/azure/attachment — proxy para imágenes de ADO
+router.get('/attachment', async (req, res) => {
+  const { url } = req.query
+  if (!url) return res.status(400).json({ error: 'URL requerida' })
+
+  try {
+    const response = await axios.get(url, {
+      headers: {
+        'Authorization': `Basic ${Buffer.from(`:${process.env.AZURE_TOKEN}`).toString('base64')}`
+      },
+      responseType: 'stream',
+      timeout: 10000
+    })
+    res.set('Content-Type', response.headers['content-type'])
+    res.set('Cache-Control', 'public, max-age=3600')
+    response.data.pipe(res)
+  } catch (err) {
+    res.status(500).json({ error: err.message })
   }
 })
 
