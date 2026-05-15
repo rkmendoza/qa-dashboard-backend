@@ -34,7 +34,7 @@ router.get('/sync', async (req, res) => {
       `https://dev.azure.com/${process.env.AZURE_ORG}/${encodeURIComponent(process.env.AZURE_PROJECT)}/_apis/wit/wiql?api-version=7.0`,
       {
         query: `SELECT [System.Id] FROM WorkItems 
-                WHERE [System.State] = 'Ready for QA'
+                WHERE [System.State] IN ('Ready for QA', 'QA Validated', 'Failed')
                 AND [System.TeamProject] = 'CS Level'
                 ORDER BY [System.CreatedDate] DESC`
       },
@@ -79,13 +79,16 @@ router.get('/sync', async (req, res) => {
         severity = priorityMap[rawPriority] || '3 - Medium'
       }
 
+      const rawPath = item.fields['System.IterationPath'] || ''
+      const sprint = rawPath.split('\\').pop() || 'Sin sprint'
+
       return {
-        //id: `ADO-${item.id}`,
         id: item.id,
         title: item.fields['System.Title'],
         status: item.fields['System.State'] || 'Ready for QA',
         severity,
         assignee: item.fields['System.AssignedTo']?.displayName || 'Sin asignar',
+        sprint,
         url: `https://dev.azure.com/${process.env.AZURE_ORG}/${encodeURIComponent(process.env.AZURE_PROJECT)}/_workitems/edit/${item.id}`,
         source: 'azure',
         synced_at: new Date().toISOString()
@@ -227,6 +230,12 @@ router.patch('/update/:id', async (req, res) => {
         }
       }
     )
+
+    await supabase
+      .from('bugs_cache')
+      .update({ status, synced_at: new Date().toISOString() })
+      .eq('id', req.params.id)
+
     res.json({ updated: true })
   } catch (err) {
     res.status(500).json({ error: err.response?.data || err.message })
