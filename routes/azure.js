@@ -34,7 +34,7 @@ router.get('/sync', async (req, res) => {
       `https://dev.azure.com/${process.env.AZURE_ORG}/${encodeURIComponent(process.env.AZURE_PROJECT)}/_apis/wit/wiql?api-version=7.0`,
       {
         query: `SELECT [System.Id] FROM WorkItems 
-                WHERE [System.State] IN ('Ready for QA', 'QA Validated', 'Failed')
+                WHERE [System.State] IN ('Ready for QA', 'QA Validated', 'Failed', 'Done')
                 AND [System.TeamProject] = 'CS Level'
                 ORDER BY [System.CreatedDate] DESC`
       },

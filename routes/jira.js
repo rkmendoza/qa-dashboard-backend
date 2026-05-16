@@ -8,42 +8,50 @@ const jiraAuth = {
   password: process.env.JIRA_API_TOKEN
 };
 
-// GET /api/jira/sync — trae bugs de Jira y los guarda en Supabase
+// GET /api/jira/sync — trae todos los items de Jira del proyecto RMBL con paginación
 router.get('/sync', authMiddleware, async (req, res) => {
   try {
-    const response = await axios.get(
-      `${process.env.JIRA_BASE_URL}/rest/api/3/search`,
-      {
-        auth: jiraAuth,
-        params: {
-          jql: 'issuetype = Bug ORDER BY created DESC',
-          maxResults: 50,
-          fields: 'summary,status,priority,assignee'
-        }
-      }
-    );
+    let allIssues = []
+    let nextPageToken = null
 
-    const bugs = response.data.issues.map(issue => ({
+    do {
+      const body = {
+        jql: 'project = RMBL ORDER BY created DESC',
+        maxResults: 100,
+        fields: ['summary', 'status', 'priority', 'assignee', 'issuetype']
+      }
+      if (nextPageToken) body.nextPageToken = nextPageToken
+
+      const response = await axios.post(
+        `${process.env.JIRA_BASE_URL}/rest/api/3/search/jql`,
+        body,
+        { auth: jiraAuth }
+      )
+
+      allIssues = allIssues.concat(response.data.issues || [])
+      nextPageToken = response.data.nextPageToken || null
+    } while (nextPageToken)
+
+    const items = allIssues.map(issue => ({
       id: issue.key,
       title: issue.fields.summary,
       status: issue.fields.status?.name || 'Unknown',
       severity: issue.fields.priority?.name || 'Medium',
       assignee: issue.fields.assignee?.displayName || 'Sin asignar',
-      url: `${process.env.JIRA_BASE_URL}/browse/${issue.key}`,
-      source: 'jira',
+      url: `https://www.helpdesk.flylevel.com/jira/browse/${issue.key}`,
+      issue_type: issue.fields.issuetype?.name || 'Bug',
       synced_at: new Date().toISOString()
     }));
 
-    // Upsert en Supabase (inserta o actualiza si ya existe)
     const { error } = await supabase
-      .from('bugs_cache')
-      .upsert(bugs, { onConflict: 'id' });
+      .from('jira_cache')
+      .upsert(items, { onConflict: 'id' });
 
     if (error) return res.status(500).json({ error: error.message });
 
-    res.json({ synced: bugs.length, bugs });
+    res.json({ synced: items.length, items });
   } catch (err) {
-    res.status(500).json({ error: err.message });
+    res.status(500).json({ error: err.response?.data || err.message });
   }
 });
 
@@ -96,5 +104,105 @@ router.post('/teams-notify', authMiddleware, async (req, res) => {
     res.status(500).json({ error: err.message });
   }
 });
+
+// GET /api/jira/detail/:key — detalle completo + comentarios
+router.get('/detail/:key', async (req, res) => {
+  try {
+    const [issueRes, commentsRes] = await Promise.all([
+      axios.get(
+        `${process.env.JIRA_BASE_URL}/rest/api/3/issue/${req.params.key}`,
+        { auth: jiraAuth }
+      ),
+      axios.get(
+        `${process.env.JIRA_BASE_URL}/rest/api/3/issue/${req.params.key}/comment`,
+        { auth: jiraAuth }
+      )
+    ])
+
+    const fields = issueRes.data.fields
+
+    res.json({
+      key: issueRes.data.key,
+      title: fields.summary || '',
+      description: fields.description || '',
+      status: fields.status?.name || '',
+      severity: fields.priority?.name || '',
+      assignee: fields.assignee?.displayName || 'Sin asignar',
+      type: fields.issuetype?.name || '',
+      iteration: '',
+      area: '',
+      url: `https://www.helpdesk.flylevel.com/jira/browse/${issueRes.data.key}`,
+      comments: (commentsRes.data.comments || []).map(c => ({
+        id: c.id,
+        text: c.body || '',
+        author: c.author?.displayName || 'Desconocido',
+        date: c.created
+      }))
+    })
+  } catch (err) {
+    res.status(500).json({ error: err.response?.data || err.message })
+  }
+})
+
+// PATCH /api/jira/transition/:key — cambia estado en Jira
+router.patch('/transition/:key', async (req, res) => {
+  const { transitionId } = req.body
+
+  try {
+    await axios.post(
+      `${process.env.JIRA_BASE_URL}/rest/api/3/issue/${req.params.key}/transitions`,
+      { transition: { id: transitionId } },
+      { auth: jiraAuth }
+    )
+
+    await supabase
+      .from('jira_cache')
+      .update({ status: req.body.status, synced_at: new Date().toISOString() })
+      .eq('id', req.params.key)
+
+    res.json({ updated: true })
+  } catch (err) {
+    res.status(500).json({ error: err.response?.data || err.message })
+  }
+})
+
+// GET /api/jira/transitions/:key — lista transiciones disponibles
+router.get('/transitions/:key', async (req, res) => {
+  try {
+    const response = await axios.get(
+      `${process.env.JIRA_BASE_URL}/rest/api/3/issue/${req.params.key}/transitions`,
+      { auth: jiraAuth }
+    )
+
+    res.json(response.data.transitions || [])
+  } catch (err) {
+    res.status(500).json({ error: err.response?.data || err.message })
+  }
+})
+
+// POST /api/jira/comment/:key — agrega comentario en Jira
+router.post('/comment/:key', async (req, res) => {
+  const { text } = req.body
+
+  try {
+    const response = await axios.post(
+      `${process.env.JIRA_BASE_URL}/rest/api/3/issue/${req.params.key}/comment`,
+      {
+        body: {
+          type: 'doc',
+          version: 1,
+          content: [{
+            type: 'paragraph',
+            content: [{ type: 'text', text: text || '' }]
+          }]
+        }
+      },
+      { auth: jiraAuth }
+    )
+    res.json({ id: response.data.id })
+  } catch (err) {
+    res.status(500).json({ error: err.response?.data || err.message })
+  }
+})
 
 module.exports = router;
