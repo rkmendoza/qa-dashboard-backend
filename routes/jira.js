@@ -105,26 +105,34 @@ router.post('/teams-notify', authMiddleware, async (req, res) => {
   }
 });
 
+
 // GET /api/jira/detail/:key — detalle completo + comentarios
 router.get('/detail/:key', async (req, res) => {
   try {
     const [issueRes, commentsRes] = await Promise.all([
       axios.get(
-        `${process.env.JIRA_BASE_URL}/rest/api/3/issue/${req.params.key}`,
+        `${process.env.JIRA_BASE_URL}/rest/api/3/issue/${req.params.key}?expand=renderedFields`,
         { auth: jiraAuth }
       ),
       axios.get(
-        `${process.env.JIRA_BASE_URL}/rest/api/3/issue/${req.params.key}/comment`,
+        `${process.env.JIRA_BASE_URL}/rest/api/3/issue/${req.params.key}/comment?expand=renderedBody`,
         { auth: jiraAuth }
       )
     ])
 
     const fields = issueRes.data.fields
+    const rendered = issueRes.data.renderedFields || {}
+
+    const backendUrl = `${req.protocol}://${req.get('host')}`
+    const rewriteMedia = html => (html || '').replace(
+      /https:\/\/[^\/]+\/rest\/api\/3\/attachment\/content\//g,
+      `${backendUrl}/api/jira/attachment/`
+    )
 
     res.json({
       key: issueRes.data.key,
       title: fields.summary || '',
-      description: fields.description || '',
+      description: rewriteMedia(rendered.description || ''),
       status: fields.status?.name || '',
       severity: fields.priority?.name || '',
       assignee: fields.assignee?.displayName || 'Sin asignar',
@@ -132,9 +140,9 @@ router.get('/detail/:key', async (req, res) => {
       iteration: '',
       area: '',
       url: `https://www.helpdesk.flylevel.com/jira/browse/${issueRes.data.key}`,
-      comments: (commentsRes.data.comments || []).map(c => ({
+      comments: (commentsRes.data.comments || []).reverse().map(c => ({
         id: c.id,
-        text: c.body || '',
+        text: rewriteMedia(c.renderedBody || ''),
         author: c.author?.displayName || 'Desconocido',
         date: c.created
       }))
@@ -202,6 +210,20 @@ router.post('/comment/:key', async (req, res) => {
     res.json({ id: response.data.id })
   } catch (err) {
     res.status(500).json({ error: err.response?.data || err.message })
+  }
+})
+
+// GET /api/jira/attachment/:id — proxy para imágenes de adjuntos Jira
+router.get('/attachment/:id', async (req, res) => {
+  try {
+    const response = await axios.get(
+      `${process.env.JIRA_BASE_URL}/rest/api/3/attachment/content/${req.params.id}`,
+      { auth: jiraAuth, responseType: 'stream' }
+    )
+    res.set(response.headers['content-type'] ? { 'content-type': response.headers['content-type'] } : {})
+    response.data.pipe(res)
+  } catch (err) {
+    res.status(500).json({ error: 'Error al obtener adjunto' })
   }
 })
 
