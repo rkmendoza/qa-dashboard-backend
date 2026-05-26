@@ -41,67 +41,72 @@ router.get('/sync', async (req, res) => {
       azureAuth()
     );
 
-    const ids = queryResponse.data.workItems.slice(0, 100).map(w => w.id);
+    const allIds = queryResponse.data.workItems.map(w => w.id);
 
-    if (ids.length === 0) {
+    if (allIds.length === 0) {
       return res.json({ synced: 0, items: [] });
     }
 
-    const detailResponse = await axios.post(
-      `https://dev.azure.com/${process.env.AZURE_ORG}/_apis/wit/workitemsbatch?api-version=7.0`,
-      {
-        ids,
-        fields: [
-          'System.Id',
-          'System.Title',
-          'System.State',
-          'System.WorkItemType',
-          'Microsoft.VSTS.Common.Severity',
-          'Microsoft.VSTS.Common.Priority',
-          'System.AssignedTo',
-          'System.AreaPath',
-          'System.IterationPath'
-        ]
-      },
-      azureAuth()
-    );
-
     const priorityMap = { 1: '1 - Critical', 2: '2 - High', 3: '3 - Medium', 4: '4 - Low' }
+    const fields = [
+      'System.Id',
+      'System.Title',
+      'System.State',
+      'System.WorkItemType',
+      'Microsoft.VSTS.Common.Severity',
+      'Microsoft.VSTS.Common.Priority',
+      'System.AssignedTo',
+      'System.AreaPath',
+      'System.IterationPath'
+    ];
+    const BATCH_SIZE = 200;
+    let allItems = [];
 
-    const items = detailResponse.data.value.map(item => {
-      const rawSeverity = item.fields['Microsoft.VSTS.Common.Severity']
-      const rawPriority = item.fields['Microsoft.VSTS.Common.Priority']
+    for (let i = 0; i < allIds.length; i += BATCH_SIZE) {
+      const batch = allIds.slice(i, i + BATCH_SIZE);
+      const detailResponse = await axios.post(
+        `https://dev.azure.com/${process.env.AZURE_ORG}/_apis/wit/workitemsbatch?api-version=7.0`,
+        { ids: batch, fields },
+        azureAuth()
+      );
 
-      let severity = '3 - Medium'
-      if (rawSeverity) {
-        severity = rawSeverity
-      } else if (rawPriority) {
-        severity = priorityMap[rawPriority] || '3 - Medium'
-      }
+      const items = detailResponse.data.value.map(item => {
+        const rawSeverity = item.fields['Microsoft.VSTS.Common.Severity']
+        const rawPriority = item.fields['Microsoft.VSTS.Common.Priority']
 
-      const rawPath = item.fields['System.IterationPath'] || ''
-      const sprint = rawPath.split('\\').pop() || 'Sin sprint'
+        let severity = '3 - Medium'
+        if (rawSeverity) {
+          severity = rawSeverity
+        } else if (rawPriority) {
+          severity = priorityMap[rawPriority] || '3 - Medium'
+        }
 
-      return {
-        id: item.id,
-        title: item.fields['System.Title'],
-        status: item.fields['System.State'] || 'Ready for QA',
-        severity,
-        assignee: item.fields['System.AssignedTo']?.displayName || 'Sin asignar',
-        sprint,
-        url: `https://dev.azure.com/${process.env.AZURE_ORG}/${encodeURIComponent(process.env.AZURE_PROJECT)}/_workitems/edit/${item.id}`,
-        source: 'azure',
-        synced_at: new Date().toISOString()
-      }
-    });
+        const rawPath = item.fields['System.IterationPath'] || ''
+        const sprint = rawPath.split('\\').pop() || 'Sin sprint'
+
+        return {
+          id: item.id,
+          title: item.fields['System.Title'],
+          status: item.fields['System.State'] || 'Ready for QA',
+          severity,
+          assignee: item.fields['System.AssignedTo']?.displayName || 'Sin asignar',
+          sprint,
+          url: `https://dev.azure.com/${process.env.AZURE_ORG}/${encodeURIComponent(process.env.AZURE_PROJECT)}/_workitems/edit/${item.id}`,
+          source: 'azure',
+          synced_at: new Date().toISOString()
+        }
+      });
+
+      allItems = allItems.concat(items);
+    }
 
     const { error } = await supabase
       .from('bugs_cache')
-      .upsert(items, { onConflict: 'id' });
+      .upsert(allItems, { onConflict: 'id' });
 
     if (error) return res.status(500).json({ error: error.message });
 
-    res.json({ synced: items.length, items });
+    res.json({ synced: allItems.length, items: allItems });
   } catch (err) {
     res.status(500).json({ error: err.response?.data || err.message });
   }
