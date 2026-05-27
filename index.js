@@ -10,6 +10,7 @@ const azureRouter = require('./routes/azure');
 const authRouter = require('./routes/auth');
 const agentRouter = require('./routes/agent');
 const pnrRouter = require('./routes/pnr');
+const flightsRouter = require('./routes/flights');
 
 const app = express();
 
@@ -25,6 +26,7 @@ app.use('/api/azure', azureRouter);
 app.use('/api/auth', authRouter);
 app.use('/api/agent', agentRouter);
 app.use('/api/pnr', pnrRouter);
+app.use('/api/flights', flightsRouter);
 
 // Health check
 app.get('/api/health', (req, res) => {
