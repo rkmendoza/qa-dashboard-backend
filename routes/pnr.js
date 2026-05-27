@@ -800,10 +800,50 @@ async function runBookingFlow(searchParams, fareFamily) {
 
     // Step 12: Extract PNR from "CÓDIGO DE RESERVA"
     const confirmHtml = await page.content();
+    const confirmUrl = page.url();
+    const confirmTitle = await page.title().catch(() => '');
+    const debugStamp = `${Date.now()}-${crypto.randomUUID().slice(0, 8)}`;
+    const debugDir = '/tmp/pnr-confirmation-debug';
+    const debugBasePath = `${debugDir}/confirmation-${debugStamp}`;
+
+    fs.mkdirSync(debugDir, { recursive: true });
     fs.writeFileSync('/tmp/pnr-response.html', confirmHtml);
+    fs.writeFileSync(`${debugBasePath}.html`, confirmHtml);
 
     const $ = cheerio.load(confirmHtml);
     const bodyText = $('body').text().replace(/\s+/g, ' ');
+    fs.writeFileSync(`${debugBasePath}.txt`, bodyText);
+
+    await page.screenshot({
+      path: `${debugBasePath}.png`,
+      type: 'png',
+      fullPage: true,
+    }).catch(() => {});
+
+    const candidateMatches = {
+      codigoReserva: Array.from(bodyText.matchAll(/c[oó]digo\s+de\s+reserva[^a-z0-9]*([a-z0-9]{5,7})/gi)).map(m => m[1]?.toUpperCase()),
+      bookingCode: Array.from(bodyText.matchAll(/booking\s*(?:code|Code)[^a-z0-9]*([A-Z0-9]{5,7})/g)).map(m => m[1]?.toUpperCase()),
+      confirmationCode: Array.from(bodyText.matchAll(/confirmation\s*(?:code|Code|#)[^a-z0-9]*([A-Z0-9]{5,7})/g)).map(m => m[1]?.toUpperCase()),
+      genericPNR: Array.from(bodyText.matchAll(/\b([A-Z0-9]{6,7})\b/g)).map(m => m[1]).slice(0, 60),
+    };
+
+    fs.writeFileSync(
+      `${debugBasePath}.json`,
+      JSON.stringify({
+        timestamp: new Date().toISOString(),
+        url: confirmUrl,
+        title: confirmTitle,
+        debugFiles: {
+          html: `${debugBasePath}.html`,
+          text: `${debugBasePath}.txt`,
+          screenshot: `${debugBasePath}.png`,
+        },
+        candidateMatches,
+      }, null, 2)
+    );
+
+    console.log('[BROWSER] Confirmation debug dump:', `${debugBasePath}.{html,txt,json,png}`);
+
     const pnrMatch = bodyText.match(/código\s+de\s+reserva[^a-z0-9]*([a-z0-9]{5,7})/i);
     let pnrCode = pnrMatch ? pnrMatch[1].toUpperCase() : null;
 
