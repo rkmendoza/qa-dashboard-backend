@@ -159,3 +159,51 @@ Backend API para un dashboard de control de calidad (QA). Unifica datos de Azure
 - **Placeholders pendientes** — Jira y Teams aún no están configurados con credenciales reales.
 - **Idioma español** en mensajes de error y respuestas.
 - `bugs` es solo lectura (GET). La creación/actualización de bugs se hace directamente en Jira o Azure, no en la caché local.
+
+---
+
+## PNR Generator
+
+### Ubicación de archivos clave
+
+| Archivo | Ruta |
+|---------|------|
+| Backend route | `routes/pnr.js` (este repo) |
+| Documentación APIs | `docs/PNR-GENERATOR-ENFOQUE.md` en frontend (`qa-dashboard-frontend`) |
+| Frontend page | Pendiente de crear en `qa-dashboard-frontend/src/pages/` |
+| Context frontend | `CONTEXT.md` en `qa-dashboard-frontend` |
+| Tracking general | `tracking.md` en `qa-dashboard-frontend` |
+
+### Repositorios
+
+| Repo | Ruta local | URL GitHub |
+|------|-----------|------------|
+| Frontend | `/Users/robertmendoza/Documents/qa-dashboard-frontend` | `https://github.com/rkmendoza/qa-dashboard-frontend` |
+| Backend | `/Users/robertmendoza/Documents/qa-dashboard-backend` | `https://github.com/rkmendoza/qa-dashboard-backend` |
+
+### APIs del booking engine (sandbox: `https://estalling.flylevel.com`)
+
+Ver doc completo en `docs/PNR-GENERATOR-ENFOQUE.md` del frontend.
+
+### Flujo actual (Playwright click-through)
+
+`runBookingFlow()` en `routes/pnr.js` usa **Playwright con clics reales** en el navegador para evitar el bloqueo de Akamai en POSTs:
+
+1. **GET `/Flight/Select?...&r=false`** — Navegación con cookies Akamai inyectadas
+2. **Click "ECONOMY"** en la primera tarjeta de vuelo → se despliegan familias tarifarias
+3. **Click "Continuar con Light"** (o Comfort/Extra según `fare_family`) → se muestra resumen
+4. **Click "Continuar"** → navegación a `/nwe/passenger/`
+5. **Rellenar formulario pasajero**: nombre, apellido, DOB (dropdowns día/mes/año), email, código país +34, teléfono, checkbox privacidad
+6. **Click "Finalizar compra"** → navegación a `/nwe/payment/`
+7. **Rellenar iframes de Adyen**: card number `4111...`, expiry `0330`, CVC `737`
+8. **Click "Pagar"** → navegación a `/nwe/confirmation/`
+9. **Extraer PNR** de "CÓDIGO DE RESERVA" + código de 5 caracteres
+
+### Estado actual
+
+- ✅ `routes/pnr.js` (434 lines): `runBookingFlow()` reescrita con Playwright click-through puro — sin `page.evaluate()` + `fetch()`, sin `__remixContext` parsing, sin helpers de construcción de bodies. Código muerto eliminado (~350 lines).
+- ✅ `lib/cookieManager.js`: Playwright headless para capturar cookies Akamai, cache persistente en `.akamai-cookies.json`, validación de `_abck`, `bm_sz`, `ak_bmsc` y `__session`.
+- ✅ Frontend (`/pnr-generator`): página completa en `qa-dashboard-frontend/src/pages/PNRGenerator.jsx` con formulario y listado de historial.
+- ✅ Tabla `generated_pnrs` en Supabase con RLS.
+- ✅ URL `r=false` para one-way (evita forced round-trip que no encuentra vuelos de retorno).
+- ⚠️ **Pendiente**: probar flujo completo E2E desde el frontend (requiere login).
