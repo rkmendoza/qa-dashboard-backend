@@ -81,60 +81,69 @@ function getCacheKey(origin, destination) {
   return `${origin}-${destination}`;
 }
 
-async function availabilityHandler(req, res) {
-  try {
-    if (!AIRPRICING_SUBSCRIPTION_KEY) {
-      return res.status(500).json({
-        error: 'Falta configurar AIRPRICING_SUBSCRIPTION_KEY en backend.',
-      });
-    }
+function validateRoute(origin, destination) {
+  if (!origin || !destination) {
+    throw new Error('origin y destination son obligatorios.');
+  }
 
-    const source = req.method === 'GET' ? req.query : req.body;
-    const origin = normalizeIata(source.origin);
-    const destination = normalizeIata(source.destination);
-    const forceRefresh = String(source.forceRefresh || '').toLowerCase() === 'true';
+  if (!/^[A-Z]{3}$/.test(origin) || !/^[A-Z]{3}$/.test(destination)) {
+    throw new Error('origin y destination deben ser codigos IATA de 3 letras.');
+  }
+}
 
-    if (!origin || !destination) {
-      return res.status(400).json({
-        error: 'origin y destination son obligatorios.',
-      });
-    }
+async function getRouteAvailabilityWithCache({ origin, destination, forceRefresh = false }) {
+  if (!AIRPRICING_SUBSCRIPTION_KEY) {
+    throw new Error('Falta configurar AIRPRICING_SUBSCRIPTION_KEY en backend.');
+  }
 
-    if (!/^[A-Z]{3}$/.test(origin) || !/^[A-Z]{3}$/.test(destination)) {
-      return res.status(400).json({
-        error: 'origin y destination deben ser codigos IATA de 3 letras.',
-      });
-    }
+  const normalizedOrigin = normalizeIata(origin);
+  const normalizedDestination = normalizeIata(destination);
 
-    const cacheKey = getCacheKey(origin, destination);
-    const now = Date.now();
-    const cached = availabilityCache.get(cacheKey);
+  validateRoute(normalizedOrigin, normalizedDestination);
 
-    if (!forceRefresh && cached && now - cached.savedAt < DEFAULT_CACHE_TTL_MS) {
-      return res.json({
-        ...cached.payload,
-        cache: {
-          hit: true,
-          ageMs: now - cached.savedAt,
-          ttlMs: DEFAULT_CACHE_TTL_MS,
-        },
-      });
-    }
+  const cacheKey = getCacheKey(normalizedOrigin, normalizedDestination);
+  const now = Date.now();
+  const cached = availabilityCache.get(cacheKey);
 
-    const payload = await fetchRouteAvailability(origin, destination);
-    availabilityCache.set(cacheKey, { savedAt: now, payload });
-
-    return res.json({
-      ...payload,
+  if (!forceRefresh && cached && now - cached.savedAt < DEFAULT_CACHE_TTL_MS) {
+    return {
+      ...cached.payload,
       cache: {
-        hit: false,
-        ageMs: 0,
+        hit: true,
+        ageMs: now - cached.savedAt,
         ttlMs: DEFAULT_CACHE_TTL_MS,
       },
-    });
+    };
+  }
+
+  const payload = await fetchRouteAvailability(normalizedOrigin, normalizedDestination);
+  availabilityCache.set(cacheKey, { savedAt: now, payload });
+
+  return {
+    ...payload,
+    cache: {
+      hit: false,
+      ageMs: 0,
+      ttlMs: DEFAULT_CACHE_TTL_MS,
+    },
+  };
+}
+
+async function availabilityHandler(req, res) {
+  try {
+    const source = req.method === 'GET' ? req.query : req.body;
+    const origin = source.origin;
+    const destination = source.destination;
+    const forceRefresh = String(source.forceRefresh || '').toLowerCase() === 'true';
+
+    const payload = await getRouteAvailabilityWithCache({ origin, destination, forceRefresh });
+    return res.json(payload);
   } catch (err) {
-    return res.status(502).json({
-      error: 'No se pudo obtener disponibilidad de fechas.',
+    const isValidationError = /obligatorios|IATA/i.test(err.message || '');
+    const isConfigError = /AIRPRICING_SUBSCRIPTION_KEY/i.test(err.message || '');
+
+    return res.status(isValidationError ? 400 : isConfigError ? 500 : 502).json({
+      error: isValidationError ? err.message : 'No se pudo obtener disponibilidad de fechas.',
       details: err.response?.data || err.message,
     });
   }
@@ -144,3 +153,4 @@ router.get('/availability', availabilityHandler);
 router.post('/availability', availabilityHandler);
 
 module.exports = router;
+module.exports.getRouteAvailabilityWithCache = getRouteAvailabilityWithCache;

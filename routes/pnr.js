@@ -5,8 +5,56 @@ const crypto = require('crypto');
 const fs = require('fs');
 const { supabase, authMiddleware } = require('../middleware/auth');
 const cookieManager = require('../lib/cookieManager');
+const { getRouteAvailabilityWithCache } = require('./flights');
 
 const SANDBOX_URL = 'https://estalling.flylevel.com';
+const MAX_DATE_RETRIES = 2;
+
+function pickRandomItem(items) {
+  return items[Math.floor(Math.random() * items.length)];
+}
+
+function pickTripDatesFromAvailability(availableDates, tripType, usedCombinations = new Set()) {
+  if (!Array.isArray(availableDates) || availableDates.length === 0) {
+    throw new Error('No hay fechas disponibles para la ruta seleccionada.');
+  }
+
+  const sortedDates = [...availableDates].filter(Boolean).sort();
+
+  if (tripType === 'OW') {
+    const candidates = sortedDates.filter((date) => !usedCombinations.has(`${date}|`));
+    if (candidates.length === 0) {
+      throw new Error('No quedan fechas alternativas para OW en este listado.');
+    }
+
+    const outboundDate = pickRandomItem(candidates);
+    usedCombinations.add(`${outboundDate}|`);
+
+    return { outboundDate, inboundDate: null };
+  }
+
+  const combinations = [];
+  for (let i = 0; i < sortedDates.length; i++) {
+    for (let j = i; j < sortedDates.length; j++) {
+      const outboundDate = sortedDates[i];
+      const inboundDate = sortedDates[j];
+      const key = `${outboundDate}|${inboundDate}`;
+
+      if (!usedCombinations.has(key)) {
+        combinations.push({ outboundDate, inboundDate, key });
+      }
+    }
+  }
+
+  if (combinations.length === 0) {
+    throw new Error('No quedan combinaciones de fechas alternativas para RT en este listado.');
+  }
+
+  const selected = pickRandomItem(combinations);
+  usedCombinations.add(selected.key);
+
+  return { outboundDate: selected.outboundDate, inboundDate: selected.inboundDate };
+}
 
 function extractPNR(html) {
   const $ = cheerio.load(html);
@@ -782,8 +830,6 @@ router.post('/generate', authMiddleware, async (req, res) => {
   const tripType = body.trip_type === 'one_way' ? 'OW' : 'RT';
   const origin = body.origin || 'BCN';
   const destination = body.destination || 'BOS';
-  const outboundDate = body.outboundDate || '2026-06-07';
-  const inboundDate = tripType === 'RT' ? (body.inboundDate || '2026-06-14') : null;
   const adt = body.adt || 1;
   const chd = body.chd || 0;
   const inf = body.inf || 0;
@@ -798,6 +844,30 @@ router.post('/generate', authMiddleware, async (req, res) => {
     req.headers.authorization.split(' ')[1]
   );
 
+  let availabilityPayload;
+  try {
+    availabilityPayload = await getRouteAvailabilityWithCache({ origin, destination });
+  } catch (error) {
+    return res.status(502).json({
+      error: error.message || 'No se pudo consultar disponibilidad de fechas.',
+    });
+  }
+
+  const availableDates = availabilityPayload.dates || [];
+  if (availableDates.length === 0) {
+    return res.status(400).json({
+      error: `No hay fechas disponibles para la ruta ${origin}-${destination}.`,
+    });
+  }
+
+  const usedDateCombinations = new Set();
+  let selectedDates;
+  try {
+    selectedDates = pickTripDatesFromAvailability(availableDates, tripType, usedDateCombinations);
+  } catch (error) {
+    return res.status(400).json({ error: error.message });
+  }
+
   const { data: pnrRecord, error: insertError } = await supabase
     .from('generated_pnrs')
     .insert([{
@@ -807,8 +877,8 @@ router.post('/generate', authMiddleware, async (req, res) => {
       route_type: body.route_type || 'direct',
       origin,
       destination,
-      outbound_date: outboundDate,
-      inbound_date: inboundDate,
+      outbound_date: selectedDates.outboundDate,
+      inbound_date: selectedDates.inboundDate,
       adt, chd, inf,
       cabin: body.cabin || 'economy',
       fare_family: fareFamily,
@@ -827,58 +897,86 @@ router.post('/generate', authMiddleware, async (req, res) => {
     return res.status(500).json({ error: 'Error al crear registro: ' + insertError.message });
   }
 
-  try {
-    const result = await runBookingFlow({
-      tripType, origin, destination, outboundDate, inboundDate,
-      adt, chd, inf,
-      contactName: body.contactName,
-      contactSurname: body.contactSurname,
-      contactEmail: body.contactEmail,
-      contactPhone: body.contactPhone,
-    }, body.fare_family);
+  let lastError = null;
 
-    const updateData = {
-      status: result.pnrCode ? 'completed' : 'failed',
-      updated_at: new Date().toISOString(),
-      booking_id: result.bookingId,
-      duration_ms: result.durationMs || null,
-    };
-    if (result.pnrCode) updateData.pnr_code = result.pnrCode;
+  for (let attempt = 1; attempt <= MAX_DATE_RETRIES + 1; attempt++) {
+    try {
+      if (attempt > 1) {
+        selectedDates = pickTripDatesFromAvailability(availableDates, tripType, usedDateCombinations);
+        await supabase
+          .from('generated_pnrs')
+          .update({
+            outbound_date: selectedDates.outboundDate,
+            inbound_date: selectedDates.inboundDate,
+            updated_at: new Date().toISOString(),
+          })
+          .eq('id', pnrRecord.id);
+      }
 
-    let { data: updated, error: updateError } = await supabase
-      .from('generated_pnrs')
-      .update(updateData)
-      .eq('id', pnrRecord.id)
-      .select()
-      .single();
+      const result = await runBookingFlow({
+        tripType,
+        origin,
+        destination,
+        outboundDate: selectedDates.outboundDate,
+        inboundDate: selectedDates.inboundDate,
+        adt,
+        chd,
+        inf,
+        contactName: body.contactName,
+        contactSurname: body.contactSurname,
+        contactEmail: body.contactEmail,
+        contactPhone: body.contactPhone,
+      }, body.fare_family);
 
-    // Backward compatibility: some DBs may not have duration_ms yet.
-    if (updateError && /duration_ms/i.test(updateError.message || '')) {
-      const { duration_ms, ...withoutDuration } = updateData;
-      ({ data: updated, error: updateError } = await supabase
+      const updateData = {
+        status: result.pnrCode ? 'completed' : 'failed',
+        updated_at: new Date().toISOString(),
+        booking_id: result.bookingId,
+        duration_ms: result.durationMs || null,
+      };
+      if (result.pnrCode) updateData.pnr_code = result.pnrCode;
+
+      let { data: updated, error: updateError } = await supabase
         .from('generated_pnrs')
-        .update(withoutDuration)
+        .update(updateData)
         .eq('id', pnrRecord.id)
         .select()
-        .single());
+        .single();
+
+      // Backward compatibility: some DBs may not have duration_ms yet.
+      if (updateError && /duration_ms/i.test(updateError.message || '')) {
+        const { duration_ms, ...withoutDuration } = updateData;
+        ({ data: updated, error: updateError } = await supabase
+          .from('generated_pnrs')
+          .update(withoutDuration)
+          .eq('id', pnrRecord.id)
+          .select()
+          .single());
+      }
+
+      if (updateError) {
+        throw new Error(`Error updating generated_pnrs: ${updateError.message}`);
+      }
+
+      return res.json(updated);
+    } catch (error) {
+      lastError = error;
+      console.error(`PNR generation failed on attempt ${attempt}/${MAX_DATE_RETRIES + 1}:`, error.message);
+
+      if (attempt <= MAX_DATE_RETRIES) {
+        continue;
+      }
     }
-
-    if (updateError) {
-      throw new Error(`Error updating generated_pnrs: ${updateError.message}`);
-    }
-
-    res.json(updated);
-  } catch (error) {
-    console.error('PNR generation failed:', error.message);
-    await supabase
-      .from('generated_pnrs')
-      .update({ status: 'failed', updated_at: new Date().toISOString() })
-      .eq('id', pnrRecord.id);
-
-    res.status(500).json({
-      error: error.message,
-    });
   }
+
+  await supabase
+    .from('generated_pnrs')
+    .update({ status: 'failed', updated_at: new Date().toISOString() })
+    .eq('id', pnrRecord.id);
+
+  res.status(500).json({
+    error: lastError?.message || 'No se pudo generar PNR con fechas disponibles.',
+  });
 });
 
 router.get('/', authMiddleware, async (req, res) => {
