@@ -25,17 +25,20 @@ const makeImageUrlsAbsolute = (html) => {
     })
 }
 
-// GET /api/azure/sync — trae items en Ready for QA y los guarda en Supabase
+// GET /api/azure/sync — trae todos los items del proyecto (sin filtrar por estado) y los guarda en Supabase
 //router.get('/sync', authMiddleware, async (req, res) => {
 
 router.get('/sync', async (req, res) => {
   try {
+    const project = process.env.AZURE_PROJECT;
+    if (!project) {
+      return res.status(500).json({ error: 'AZURE_PROJECT no está configurado' });
+    }
     const queryResponse = await axios.post(
-      `https://dev.azure.com/${process.env.AZURE_ORG}/${encodeURIComponent(process.env.AZURE_PROJECT)}/_apis/wit/wiql?api-version=7.0`,
+      `https://dev.azure.com/${process.env.AZURE_ORG}/${encodeURIComponent(project)}/_apis/wit/wiql?api-version=7.0`,
       {
         query: `SELECT [System.Id] FROM WorkItems 
-                WHERE [System.State] IN ('Ready for QA', 'QA Validated', 'Failed', 'Done')
-                AND [System.TeamProject] = 'CS Level'
+                WHERE [System.TeamProject] = '${project.replace(/'/g, "''")}'
                 ORDER BY [System.CreatedDate] DESC`
       },
       azureAuth()
@@ -87,7 +90,7 @@ router.get('/sync', async (req, res) => {
         return {
           id: item.id,
           title: item.fields['System.Title'],
-          status: item.fields['System.State'] || 'Ready for QA',
+          status: item.fields['System.State'] || 'Unknown',
           severity,
           assignee: item.fields['System.AssignedTo']?.displayName || 'Sin asignar',
           sprint,
