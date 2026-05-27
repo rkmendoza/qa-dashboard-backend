@@ -811,7 +811,11 @@ async function runBookingFlow(searchParams, fareFamily) {
     fs.writeFileSync(`${debugBasePath}.html`, confirmHtml);
 
     const $ = cheerio.load(confirmHtml);
-    const bodyText = $('body').text().replace(/\s+/g, ' ');
+
+    // Remove non-content nodes so confirmation text is not polluted by analytics/scripts.
+    $('script, style, noscript, iframe').remove();
+
+    const bodyText = $('body').text().replace(/\s+/g, ' ').trim();
     fs.writeFileSync(`${debugBasePath}.txt`, bodyText);
 
     await page.screenshot({
@@ -820,7 +824,11 @@ async function runBookingFlow(searchParams, fareFamily) {
       fullPage: true,
     }).catch(() => {});
 
+    const domBookingCodeRaw = $('.booking-code').first().text().trim();
+    const domBookingCode = (domBookingCodeRaw.match(/[A-Z0-9]{5,7}/i)?.[0] || '').toUpperCase() || null;
+
     const candidateMatches = {
+      domBookingCode: domBookingCode ? [domBookingCode] : [],
       codigoReserva: Array.from(bodyText.matchAll(/c[oó]digo\s+de\s+reserva[^a-z0-9]*([a-z0-9]{5,7})/gi)).map(m => m[1]?.toUpperCase()),
       bookingCode: Array.from(bodyText.matchAll(/booking\s*(?:code|Code)[^a-z0-9]*([A-Z0-9]{5,7})/g)).map(m => m[1]?.toUpperCase()),
       confirmationCode: Array.from(bodyText.matchAll(/confirmation\s*(?:code|Code|#)[^a-z0-9]*([A-Z0-9]{5,7})/g)).map(m => m[1]?.toUpperCase()),
@@ -844,8 +852,8 @@ async function runBookingFlow(searchParams, fareFamily) {
 
     console.log('[BROWSER] Confirmation debug dump:', `${debugBasePath}.{html,txt,json,png}`);
 
-    const pnrMatch = bodyText.match(/código\s+de\s+reserva[^a-z0-9]*([a-z0-9]{5,7})/i);
-    let pnrCode = pnrMatch ? pnrMatch[1].toUpperCase() : null;
+    const pnrMatch = bodyText.match(/c[oó]digo\s+de\s+reserva[^a-z0-9]*([A-Z0-9]{5,7})\b/i);
+    let pnrCode = domBookingCode || (pnrMatch ? pnrMatch[1].toUpperCase() : null);
 
     if (!pnrCode) {
       pnrCode = extractPNR(confirmHtml);
