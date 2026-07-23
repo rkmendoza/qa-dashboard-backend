@@ -1,0 +1,66 @@
+[
+  {
+    "id": "6ba92382-51cd-42c6-8083-1145fe3c2c3c",
+    "bug_id": "72215",
+    "test_plan_id": null,
+    "test_case_id": "b71641c7-1857-40b6-9ba3-e099fddb3860",
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-12T22:47:24.97398+00:00"
+  },
+  {
+    "id": "383f7d56-7491-47e7-ac96-96c1beb02f46",
+    "bug_id": "72215",
+    "test_plan_id": null,
+    "test_case_id": "ba6c1f9d-5b55-4327-b323-e2e7e6c635c4",
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-12T22:47:49.904607+00:00"
+  },
+  {
+    "id": "63b52a65-7523-4efa-97ac-50cdde5ae931",
+    "bug_id": "73671",
+    "test_plan_id": null,
+    "test_case_id": "8c37842e-0aec-40d1-8f6d-f66aa086690b",
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-13T20:52:49.922532+00:00"
+  },
+  {
+    "id": "d686b328-4f02-4abb-ab0e-b07266dbc507",
+    "bug_id": "70339",
+    "test_plan_id": null,
+    "test_case_id": "ba6c1f9d-5b55-4327-b323-e2e7e6c635c4",
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-13T21:27:06.92926+00:00"
+  },
+  {
+    "id": "bd9b3289-9bca-4b4d-beed-cd5a5313aa9e",
+    "bug_id": "70339",
+    "test_plan_id": "c9120be6-f1bd-46a0-af77-27fe692d345a",
+    "test_case_id": null,
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-13T21:27:17.69354+00:00"
+  },
+  {
+    "id": "a730eb10-a12a-4b71-9658-eb66d63f02e7",
+    "bug_id": "67422",
+    "test_plan_id": null,
+    "test_case_id": "8c37842e-0aec-40d1-8f6d-f66aa086690b",
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-14T12:11:06.877519+00:00"
+  },
+  {
+    "id": "f4f688b1-7b33-4dea-86c3-edeeb4fb0908",
+    "bug_id": "67422",
+    "test_plan_id": "a97b676f-53b0-4ad3-8ce4-6e388051075e",
+    "test_case_id": null,
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-14T12:11:10.857128+00:00"
+  },
+  {
+    "id": "53243f1e-8130-481d-bedb-e647ad965503",
+    "bug_id": "69464",
+    "test_plan_id": "7ad77efd-e740-4604-bbeb-9a5c820a43ea",
+    "test_case_id": null,
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-18T09:33:12.445372+00:00"
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "agent_sessions": {
+    "rows": 6,
+    "file": "agent_sessions.json"
+  },
+  "allowed_domains": {
+    "rows": 3,
+    "file": "allowed_domains.json"
+  },
+  "bug_associations": {
+    "rows": 8,
+    "file": "bug_associations.json"
+  },
+  "bug_tc_executions": {
+    "rows": 0,
+    "file": "bug_tc_executions.json"
+  },
+  "bug_testcases": {
+    "rows": 0,
+    "file": "bug_testcases.json"
+  },
+  "bug_verifications": {
+    "rows": 0,
+    "file": "bug_verifications.json"
+  },
+  "bugs_cache": {
+    "rows": 3327,
+    "file": "bugs_cache.json"
+  },
+  "documents": {
+    "rows": 43,
+    "file": "documents.json"
+  },
+  "generated_pnrs": {
+    "rows": 13,
+    "file": "generated_pnrs.json"
+  },
+  "jira_cache": {
+    "rows": 421,
+    "file": "jira_cache.json"
+  },
+  "modules": {
+    "rows": 8,
+    "file": "modules.json"
+  },
+  "plan_executions": {
+    "rows": 37,
+    "file": "plan_executions.json"
+  },
+  "profiles": {
+    "rows": 2,
+    "file": "profiles.json"
+  },
+  "test_cases": {
+    "rows": 37,
+    "file": "test_cases.json"
+  },
+  "test_executions": {
+    "rows": 37,
+    "file": "test_executions.json"
+  },
+  "test_plan_cases": {
+    "rows": 16,
+    "file": "test_plan_cases.json"
+  },
+  "test_plans": {
+    "rows": 4,
+    "file": "test_plans.json"
+  },
+  "_rls_policies": {
+    "rows": 23,
+    "file": "_rls_policies.json"
+  },
+  "_indexes": {
+    "rows": 22,
+    "file": "_indexes.json"
+  },
+  "_schemas": {
+    "rows": 98,
+    "file": "_schemas.json"
+  }
+}

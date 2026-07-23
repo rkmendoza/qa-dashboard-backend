@@ -1,0 +1,42 @@
+[
+  {
+    "id": "c9120be6-f1bd-46a0-af77-27fe692d345a",
+    "name": "aeaersdfd",
+    "description": "sdadfadfdsasd",
+    "module": "Otros",
+    "status": "active",
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-12T21:48:48.577446+00:00",
+    "updated_at": "2026-05-13T20:40:41.697+00:00"
+  },
+  {
+    "id": "7ad77efd-e740-4604-bbeb-9a5c820a43ea",
+    "name": "Regresion 2",
+    "description": "",
+    "module": "Cancelaciones",
+    "status": "completed",
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-14T11:10:07.189153+00:00",
+    "updated_at": "2026-05-14T11:13:20.042+00:00"
+  },
+  {
+    "id": "a97b676f-53b0-4ad3-8ce4-6e388051075e",
+    "name": "tp2",
+    "description": "asdfasd",
+    "module": "Cancelaciones",
+    "status": "draft",
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-14T12:09:26.420216+00:00",
+    "updated_at": "2026-05-14T12:09:26.420216+00:00"
+  },
+  {
+    "id": "166f7e41-c6ae-44eb-b2ea-6e7b089c7f02",
+    "name": "QA Agent - 71546",
+    "description": "Plan generado automáticamente para el bug 71546: [Find Flights] - Revisión y homogeneización del flujo de creación de reservas en Rambla",
+    "module": "Otros",
+    "status": "active",
+    "created_by": "321e2426-7f52-4bc3-bfe1-2833885bb027",
+    "created_at": "2026-05-18T16:32:03.23201+00:00",
+    "updated_at": "2026-05-18T16:32:37.052+00:00"
+  }
+]

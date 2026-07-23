@@ -1,0 +1,4212 @@
+[
+  {
+    "id": "RMBL-471",
+    "title": "[Cambio de vuelo] Cambio realizado sin generación de link de pago cuando tenía coste",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-471",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-429",
+    "title": "[Voucher] Flexibilidad por eventos extraordinarios",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-429",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-472",
+    "title": "[Cambio de vuelo] Intento de reemisión de EMD de asiento cuando el asiento ya no estaba asignado",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-472",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-432",
+    "title": "[Voucher] Módulo de gestión de vouchers",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-432",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-431",
+    "title": "[Refund] Reembolsar emd usado",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-431",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-428",
+    "title": "[Voucher][Refund] Cancelación y reembolso de voucher",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-428",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-470",
+    "title": "[Cambio de vuelo] Importe de segmento mayor que en tarificador",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-470",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-449",
+    "title": "K2CT8 - LMKE0 - Estado de billetes incorrecto",
+    "status": "In Progress",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-449",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-469",
+    "title": "[Voucher] Simbolo de dolar cuando se aplica un voucher en la compra de un Anciliary en una compra de euros",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-469",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-148",
+    "title": "Error al consultar reserva 'Nullable object must have a value.'",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-148",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-125",
+    "title": "SSR No Disponible TKNM",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-125",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-467",
+    "title": "[Recuperación] reservas Stand By",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-467",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-448",
+    "title": "[Cambio de vuelo] Error al intentar hacer cambio de vuelo a fechas después de enero 2027",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-448",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-447",
+    "title": "[Voucher] Error al aplicar voucher creado en Rambla, existente en Voucher API",
+    "status": "Ready for QA",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-447",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-446",
+    "title": "[Reservas] Mejorar el flujo  de gestión PNRs otras Cias",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-446",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-445",
+    "title": "[Refund] Visibilidad Full",
+    "status": "In Progress",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-445",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-444",
+    "title": "[Reservas] Recuperación \"try again\"",
+    "status": "Ready for QA",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-444",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-443",
+    "title": "[Voucher] Generación de códigos aleatorios",
+    "status": "To Do",
+    "severity": "Low",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-443",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-442",
+    "title": "[Ancillaries] Extra seats (comprar un asiento vacío)",
+    "status": "To Do",
+    "severity": "Low",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-442",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-441",
+    "title": "Integración Amadeus??? 2027",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-441",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-440",
+    "title": "[Pago] Integración carrito RAMBLA en MMB",
+    "status": "To Do",
+    "severity": "Low",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-440",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-439",
+    "title": "[Pago] Integración Amex, Paypal, Bizum",
+    "status": "To Do",
+    "severity": "Low",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-439",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-438",
+    "title": "[CNX] Generación reservas CX (sin NDC VY)",
+    "status": "To Do",
+    "severity": "Low",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-438",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-437",
+    "title": "[CNX] Integración VY NDC para venta ancillaries VY",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-437",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-436",
+    "title": "[Ancillaries] Añadir cuna",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-436",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-435",
+    "title": "Ancillaries",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-435",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-434",
+    "title": "[Ancillaries] Añadir PETs/SVAN",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-434",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-433",
+    "title": "[Reserva] Mejora en cambio de nombre",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-433",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-430",
+    "title": "[Refund] Total, parcial, anciliaries, tasas, 24h, downgradings, total/parcial/emd autorizado",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-430",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-468",
+    "title": "[Cambio de vuelo] Intento de cobro indebido al hacer cambio a partir de cambio involuntario de +3H",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-468",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-466",
+    "title": "[Refund] Error BANK REFUND FAILED - QCNDW",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-466",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-465",
+    "title": "[Pago][Cambio de vvuelo] Se ejecuta el cambio sin aplicar el pago - H1D5F",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-465",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-464",
+    "title": "Cambio de correo de contacto no aparece en el summary al guardar",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-464",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-463",
+    "title": "NECRS - Error Fare Paid",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-463",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-462",
+    "title": "[Cambio de vuelo] EMD de equipaje no reemitido al hacer cambio",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-462",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-461",
+    "title": "[Cambios de vuelo] Error NOT FOUND AN... - L5GEB",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-461",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-460",
+    "title": "[Cambios de vuelos] No permite cambiar vuelos - HNJPG",
+    "status": "Validated",
+    "severity": "High",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-460",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-459",
+    "title": "[Voucher] Error al aplicar pago con Voucher - HQYTY",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-459",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-458",
+    "title": "[Cambio de Nombre] No permite agregar segundo apellido - LCKZY",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-458",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-457",
+    "title": "[History] Error de carga en IA Report - P232D",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-457",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-456",
+    "title": "[Ancillaries] Asiento Salida de emergencia-> XL",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-456",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-455",
+    "title": "Asistencia especial, marcar eleccíon con código",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-455",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-454",
+    "title": "[Cambio de nombre] Error al intentar cambiar apellido 'Surname must be similar'",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-454",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-453",
+    "title": "[Ancillaries] Error al intentar asignar asiento 'Not found an entity of type CSAncillary in the reserve, that can be updated'",
+    "status": "Ready for QA",
+    "severity": "High",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-453",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-452",
+    "title": "QMVCP - RAMBLA muestra opción de aceptar cuando el cambio ya está confirmado en web",
+    "status": "In Progress",
+    "severity": "High",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-452",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-451",
+    "title": "J337G - Reglas de cambio/tarifa no claramente reflejadas + mala etiquetación de estados (Refunded / Voucher)",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-451",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-450",
+    "title": "P1WE5 - Perdida BAG",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-450",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-427",
+    "title": "[Historico PNR] Cambios voluntarios histórico de transacciones (incorporado en el histórico IA)",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-427",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-426",
+    "title": "[Reservas] Mejoras en visualización de la disrupción en ventana comercial",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-426",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-425",
+    "title": "[Reservas] Mejoras en periodo de cortesía",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-425",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-424",
+    "title": "[Ancillaries] Reasignación de asientos sin coste",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-424",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-423",
+    "title": "[Reservas] Identificación de overbooking, downgrades y missconnect",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-423",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-422",
+    "title": "[Cambio de vuelo] Error al aceptar cambio involuntario 'Not found an entity of type CSJourney in the reserve, that can be updated'",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-422",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-421",
+    "title": "[Cambio de vuelo] Error 'Object reference not set to an instance of an object.' al seleccionar fecha",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-421",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-420",
+    "title": "[Pago] Detalle de pagos por medio de pago",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-420",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-419",
+    "title": "[Reserva] Refinamiento booking history AI",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-419",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-418",
+    "title": "[Reservas] Visualización de la reserva",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-418",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-417",
+    "title": "[Reservas] Histórico de reservas a 5 Años",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-417",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-416",
+    "title": "[RESERVAS] Recuperación de 3ª Placas (read only)                   ",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-416",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-415",
+    "title": "[PAGO] Expiración de pago y limpieza del carrito",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-415",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-414",
+    "title": "[PAGO][Voucher] Consumo de voucher por el cliente en proceso de compra",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-414",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-413",
+    "title": "[CNX] Cambio de Datos personales",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-413",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-412",
+    "title": "[Pago] (Reabierto) Después de que PAX pagara en el link, no se procesó lo que compró",
+    "status": "To Do",
+    "severity": "Low",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-412",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-411",
+    "title": "[EVOLUTIVO] Estado de PNR y TKT",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-411",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-407",
+    "title": "[Cancelaciones][Voucher] Error (Ayer) y aprobación(Hoy) de una cancelación ",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-407",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-406",
+    "title": "[Cancelaciones][Voucher] Comportamiento extraño de PNR canceladas al día siguiente",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-406",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-405",
+    "title": "[Refund] Actualización de estado de TKT",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-405",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-404",
+    "title": "[Voucher] Vigencia de Voucher",
+    "status": "READY TO DEV",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-404",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-403",
+    "title": "[Cambio de vuelo] Intento de reemisión de billete ya reemitido",
+    "status": "In Progress",
+    "severity": "Low",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-403",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-402",
+    "title": "[REFUND] Generación de Voucher vuelos CNX",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-402",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-401",
+    "title": "[CANCELACIONES][VOUCHER][RT] Cuando un vuelo a VOLADO y el otro esta pendiente de volar, se esta haciendo las devoluciones de ambos",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-401",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-400",
+    "title": "[Ancillaries] Asiento Salida de emergencias -> No Inf",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-400",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-399",
+    "title": "[Cancelaciones][Voucher] Se queda 'congelada' la petición de cancelación si da ERROR en la ejecucción",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-399",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-398",
+    "title": "Pagos",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-398",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-397",
+    "title": "[Cancelaciones] Flex aplicado da error",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-397",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-396",
+    "title": "[FLEX] Si se ha consumió el FLEX no debe aparecer en RAMBLA",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-396",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-395",
+    "title": "[Refund] Caso de uso -24 hs",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-395",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-394",
+    "title": "History",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-394",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-393",
+    "title": "[Cancelaciones] Algunos PNR se muestran HK cuando están en UN en reciber",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-393",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-392",
+    "title": "UX",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Ot Vidal",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-392",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-391",
+    "title": "[Cambio de vuelo] Error 500 al cargar calendario de fechas de vuelo",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-391",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-390",
+    "title": "[Cambio de vuelo] No se añade tramo de ida en billete reemitido de reserva RT",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-390",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-389",
+    "title": "[Asistencia especial] Datos no obligatorias generan bloqueo",
+    "status": "Validated",
+    "severity": "High",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-389",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-388",
+    "title": "[Seat Map]  ACMI de EuroAtlantic",
+    "status": "Validated",
+    "severity": "High",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-388",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-387",
+    "title": "[Cambio de vuelo] Se eliminan los segmentos de ida original y nuevo en reserva RT",
+    "status": "Ready for QA",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-387",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-386",
+    "title": "[EVOLUTIVO] Cambios de Vuelos",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-386",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-385",
+    "title": "Error \"Something went wrong! Try again\" al intentar acceder a la reserva",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-385",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-384",
+    "title": "Error 500 al intentar consultar reserva",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-384",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-383",
+    "title": "[Seatmap] Asientos XL se muestran como estándar",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-383",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-382",
+    "title": "Error: The JSON value opuld not be converted to System",
+    "status": "Validated",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-382",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-381",
+    "title": "BlockReference Y263.json not found",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-381",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-380",
+    "title": "[Cambio de vuelo] Error en cambio de vuelo UN \"Invalid segment configuration\"",
+    "status": "Ready for QA",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-380",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-379",
+    "title": "[Pago] Después de que PAX pagara en el link, no se procesó lo que compró",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-379",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-377",
+    "title": "[Cambio de vuelo Voluntario] Precio de ambos tramos",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-377",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-376",
+    "title": "JZR3Z - Cambiar cabina en reserva y billete de \"Q\" a \"T\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-376",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-375",
+    "title": "[Cambio de vuelo] Segmento por eliminar para cambiar al nuevo no se elimina",
+    "status": "In Progress",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-375",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-374",
+    "title": "[Cambio de nombre] Duplicación de SSR OTHS al hacer cambio",
+    "status": "Ready for QA",
+    "severity": "Low",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-374",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-373",
+    "title": "[Cambio de vuelo] Error de validación al buscar fechas para 2027",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-373",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-370",
+    "title": "[Ancillaries] Error sobre cantidad de forma de pago incorrecta en ResiberNet",
+    "status": "In Progress",
+    "severity": "Low",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-370",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-372",
+    "title": "NGN9P - Corregir cabina en billete y reserva de \"K\" a \"E\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-372",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-369",
+    "title": "Evolutivo REFUND",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-369",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-368",
+    "title": "[Cambio de vuelo] Error en Resiber \"Nuevo segmento inválido\" al hacer cambio",
+    "status": "Ready for QA",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-368",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-367",
+    "title": "[Cambio de vuelo] PAX pierde SSR DOCS después de hacer cambio",
+    "status": "Validated",
+    "severity": "High",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-367",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-371",
+    "title": "KKS41 - Fare basis vacío en tramo de vuelta después de cambio de vuelo",
+    "status": "To Do",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-371",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-366",
+    "title": "[Stand By] No se recupera correctamente P788S",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-366",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-365",
+    "title": "KYHPD - Rambla no permite asignar asiento correctamente ",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-365",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-364",
+    "title": "[]VOUCHER] Recarga de Vouchers",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-364",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-363",
+    "title": "[VOUCHER] No se lee en la web",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-363",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-362",
+    "title": "[LOPA] Diferenci de Lopa en Rambla y Resiber",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-362",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-361",
+    "title": "[Cambios de Nombre] No permite cambio de Fecha de Nac.",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-361",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-360",
+    "title": "[FEE] Cambios de vuelo",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-360",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-359",
+    "title": "[VOUCHER] Noes posible aplicar Voucher al flujo de compra",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-359",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-358",
+    "title": "LOPA No coincide WEB->Rambla",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-358",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-357",
+    "title": "[Permiso especial] Requerimiento de permisos supervisor o Super agente",
+    "status": "In Progress",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-357",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-356",
+    "title": "[ASIENTOS] Lógica de reasignación de asientos",
+    "status": "Done",
+    "severity": "Highest",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-356",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-355",
+    "title": "[VOUCHER]Con diferencia de monedas",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-355",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-354",
+    "title": "[VOUCHER] No se emite voucher x asiento",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-354",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.721+00:00"
+  },
+  {
+    "id": "RMBL-353",
+    "title": "[FLEX]Consumo de flex",
+    "status": "Ready for QA",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-353",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-352",
+    "title": "[Cambios de vuelo Voluntario]Cambio de itinerario sin ejecución de pago",
+    "status": "Done",
+    "severity": "Highest",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-352",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-351",
+    "title": "PNR Histori - Identificar acciones",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-351",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-350",
+    "title": "Incidencias CAC",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-350",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-349",
+    "title": "[COMUNICACIONES] Mail Link De Pago",
+    "status": "Defining",
+    "severity": "Low",
+    "assignee": "Paula Daniela Bottaniz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-349",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-347",
+    "title": "[REFUND]  Identificación y bloqueo de reserva durante solicitudes de refund",
+    "status": "In Progress",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-347",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-346",
+    "title": "[REFUND] El importe mostrado para devolver es mayor al importe pagado en la reserva",
+    "status": "Ready for QA",
+    "severity": "Highest",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-346",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-345",
+    "title": "Flight status - historico",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-345",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-344",
+    "title": "PET",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-344",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-343",
+    "title": "Emisión de reservas",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-343",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-342",
+    "title": "[REFUND] Notificaciones automáticas al pasajero en proceso y ejecución de refund",
+    "status": "BLOCKED",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-342",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-348",
+    "title": "NB4XE - Corregir cabina en reserva y billete de \"O\" a \"T\" (+ reasignación asientos)",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-348",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-340",
+    "title": "[UX] Lista de Nº de vuelo",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Ot Vidal",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-340",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-341",
+    "title": "LCL5V - Corregir cabina en reserva y billete de \"O\" a \"T\" ",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-341",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-339",
+    "title": "Reservas duplicadas con identificadores diferentes",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-339",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-338",
+    "title": "Evolutivo PNR History",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-338",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-337",
+    "title": "MG7CQ - Cambio de nombre en billete por formato incorrecto",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-337",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-335",
+    "title": "[Cambio de vuelo] Al realizar el cambio se pierde fare basis en billete",
+    "status": "Validated",
+    "severity": "Highest",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-335",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-334",
+    "title": "[Batería de test] PNR FLEX SBX para  Formaciones CAC",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-334",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-336",
+    "title": "LYG89 - Añadir fare basis en el tramo de vuelta",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-336",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-333",
+    "title": "[Ancillaries] Intento de cambio de asientos no elimina los asientos ya existentes",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-333",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-332",
+    "title": "[Cambio de nombre] Se cambia nombre del primer PAX y se reemite el billete del segundo",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-332",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-331",
+    "title": "QD0XL",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-331",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-330",
+    "title": "PR8X2",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-330",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-329",
+    "title": "[Voucher] Intento de generación de voucher con pago 0",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-329",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-315",
+    "title": "[Cambio de nombre/vuelo] Equipaje no reasignado después de hacer cambio",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-315",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-314",
+    "title": "[Batería de test] PNR Test Formaciónes",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-314",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-313",
+    "title": "SEAT MAP - business",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-313",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-312",
+    "title": "error cambio de fecha - P04VQ",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-312",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-311",
+    "title": "Problemas de asignación múltiples asientos",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-311",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-310",
+    "title": "Disrupción TK sin aceptación CC - QLGQG",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-310",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-309",
+    "title": "Null Reference - falta de infi en FaseClass - Q1YD5",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-309",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-308",
+    "title": "Null Reference - error genérico de sistema - KHCMR",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-308",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-307",
+    "title": "Cambio no permitido por plazas - KLPHV",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-307",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-306",
+    "title": "error NDCReissieTKT por CIA - Reissie y Agregar segt- PROX2",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-306",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-305",
+    "title": "Error cambio involuntario al agregar segmentos - H7NNE",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-305",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-304",
+    "title": "Visual duplicada en resumen",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-304",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-303",
+    "title": "[FLEX] Consumo de Flex",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-303",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-302",
+    "title": "[Refund] Parcial de EMD",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-302",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-301",
+    "title": "[Ancillaries] Asignación falla si PAX tiene apellidos compuestos",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-301",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-300",
+    "title": "PO - Test",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-300",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-299",
+    "title": "Duplicidad de Información de Vuelo",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-299",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-298",
+    "title": "[Grestión] Cambios de Vuelo CAC",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-298",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-297",
+    "title": "Necesidades Especiales",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-297",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-296",
+    "title": "FLEX",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-296",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-295",
+    "title": "[FLEX] Nueva Condiciones para uso de Fee de cambio y  Flex ",
+    "status": "In Progress",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-295",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-294",
+    "title": "[Voucher] Mail Aquí tienes tu voucher",
+    "status": "In Progress",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-294",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-326",
+    "title": "N8V6E - Cambio de cabina de \"V\" a \"E\" (+ reasignación de asientos)",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-326",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-327",
+    "title": "HQ4VL - Cambio de cabina a Premium (+reasignación de asientos)",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-327",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-293",
+    "title": "Vuelos en conexión",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-293",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-292",
+    "title": "Módulo Influencers",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-292",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-291",
+    "title": "Emisión de Reservas",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-291",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-290",
+    "title": "Voucher",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-290",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-289",
+    "title": "Refund",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-289",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-288",
+    "title": "Incidencias Help Desk",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-288",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-287",
+    "title": "[Cambios de Nombre] Caracteres especiales",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-287",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-281",
+    "title": "Modificar fecha Voucher",
+    "status": "READY TO DEV",
+    "severity": "High",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-281",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-280",
+    "title": "[Cambios de vuelo] Control de casos de CAC",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-280",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-279",
+    "title": "[Cambio de vuelo] Billetes no se reemiten con la nueva fecha de vuelo",
+    "status": "Ready for QA",
+    "severity": "High",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-279",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-328",
+    "title": "JXES5 - Cambio de cabina de \"O\" a \"E\" y \"T\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-328",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-278",
+    "title": "Integración mensajería: cambiar de 2 llamadas API a 1",
+    "status": "In Progress",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-278",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-277",
+    "title": "[Mail de confirmación] Detalle del pago",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-277",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-276",
+    "title": "Asientos Rambla se asignan sin coste al confirmar cambios aunque el precio aparece en el mapa",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-276",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-275",
+    "title": "[Ancillaries] Valor incorrecto de maletas asignadas a PAX a través de Resiber",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-275",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-325",
+    "title": "JHNKG / JHNWK - Cambiar cabina de \"O, Q\" a \"T\" (necesita reasignación de asientos)",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-325",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-324",
+    "title": "HFK19 - Cambiar cabina de \"N\" a \"T\" (necesita reasignación de asientos)",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-324",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-274",
+    "title": "[Ancillaries] Seatmap vacío en UI para reserva KRGYT (PRO) aunque la API devuelve datos",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-274",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-273",
+    "title": "[Passangers] No es posible modificar el nombre de PAX con apellidos compuestos desde Rambla",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-273",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-272",
+    "title": "[PROD] CAMBIO DE NOMBRE",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-272",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-271",
+    "title": "[PROD] Cambio de vuelo directo voluntario SIN asiento comprado",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-271",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-284",
+    "title": "K8H1J - Corrección de nombre manual",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-284",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-270",
+    "title": "[Vocuher] Se queda la reserva para devolver un importe cuando se ha hecho un cambio de vuelo",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-270",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-269",
+    "title": "Error recuperar reservas",
+    "status": "Done",
+    "severity": "High",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-269",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-268",
+    "title": "[Seat] Error cambio asiento de pago",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-268",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-267",
+    "title": "PRECIOS ASIENTO",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-267",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-283",
+    "title": "M4DJG  //  NQ7EK - Corregir fare basis en 1ra reserva y eliminar segmento antiguo en 2nda reserva",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-283",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-266",
+    "title": "Pago y aplicación del voucher de asiento tras cambio de vuelo",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-266",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-264",
+    "title": "Refund total de TKT sin EMD asociados",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-264",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-263",
+    "title": "Activar reembolsos en PROD",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Víctor Moreno Rodriguez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-263",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-262",
+    "title": "[CNX] Cambios de vuelo con conexión (voluntarios e involuntarios)",
+    "status": "Ready for QA",
+    "severity": "Highest",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-262",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-261",
+    "title": "[Disrruptions] Resolver incidencia INF en cambios de vuelo directos involuntarios",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Víctor Moreno Rodriguez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-261",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-260",
+    "title": "[Disrupciones] Cambio de vuelo directo involuntario con asiento comprado",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-260",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-259",
+    "title": "Resolver incidencia INF en cambios de vuelo directos voluntarios",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-259",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-258",
+    "title": "[PROD] Cambio de vuelo directo voluntario con asiento comprado",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-258",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-257",
+    "title": "Habilitar SSR INF en Resiber PROD para cambios de nombre",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-257",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-256",
+    "title": "PAGOS",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-256",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-282",
+    "title": "MSREG - Corrección de nombre manual",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-282",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-255",
+    "title": "[Ticket History] Ticket History vacío en reservas PRE y PRO",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-255",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-254",
+    "title": "No se puede acceder a una reserva en Rambla cuando uno de los billetes está en estado CHECKED IN (error 500)",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-254",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-323",
+    "title": "LQQ0L - Cambiar cabina de \"Q\" a \"T\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-323",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-253",
+    "title": "Cambio de correo de contacto no actualiza el correo en Ecommerce",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-253",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-252",
+    "title": "Visualización de tarifa errónea",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-252",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-322",
+    "title": "KB267 - Cambiar cabina de \"O\" a \"T\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-322",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-321",
+    "title": "LXR1E - Cambiar cabina de \"O, Q\" a \"T\" (necesita reasignación de asientos)",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-321",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-286",
+    "title": "HKX7T - Reemisión de billete para que nombre de PAX sea \"MATIAS URIEL\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-286",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-251",
+    "title": "[Ancillaries] Asientos de SSR NSST se visualizan como 'SEAT ASSIGNMENT'",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-251",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-250",
+    "title": "[PRO] Nueva subida",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-250",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-249",
+    "title": "[Cambio de vuelo] Rambla intenta upgradear los asientos a PAX cuando no le corresponde",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-249",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-248",
+    "title": "REFUNDS",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-248",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-247",
+    "title": "[Pago] Medios de pago (amex, bizum, paypal)",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-247",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-246",
+    "title": "Añadir Infant",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-246",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-245",
+    "title": "Adaptación para split y refunds en EMDs",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-245",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-244",
+    "title": "Módulo antifraude para cancelación de PNRs",
+    "status": "To Do",
+    "severity": "High",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-244",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-243",
+    "title": "Módulo Influencers y Gestos Comerciales",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-243",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-242",
+    "title": "[Cambio de vuelo] No se transfiere comida/boarding priority que tenía PAX",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-242",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-241",
+    "title": "[Passanger] No refleja la información del contacto: Nombre, apellido y Country Code ",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Miguel Colón",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-241",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-239",
+    "title": "[Ancillaries] Maletas compradas desde Rambla no asignadas en Resiber",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-239",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-237",
+    "title": "FIX – Cambio de nombre de infant",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-237",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-235",
+    "title": "Flujo de compra con voucher",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-235",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-234",
+    "title": "Flujo de creación de Reserva",
+    "status": "BLOCKED",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-234",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-233",
+    "title": "Reembolsos – Summary y estatus al recuperar el reembolso",
+    "status": "In QA",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-233",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-231",
+    "title": "Billetes de pasajeros aparecen múltiples veces cuando no deberían",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-231",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-229",
+    "title": "[Mejora] Ajuste del flujo y front  cambios involuntarios (±3 horas)",
+    "status": "Ready for QA",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-229",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-320",
+    "title": "LZTD9 - Cambiar cabina de \"Q\" a \"T\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-320",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-319",
+    "title": "JF9MQ - Cambiar cabina de \"N\" a \"T\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-319",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-318",
+    "title": "P6BC5  - Cambiar cabina de \"N\" a \"T\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-318",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-228",
+    "title": "[Voucher] Emisión de voucher",
+    "status": "Validated",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-228",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-227",
+    "title": "[BAG] Capar bag en vuelos en conexión - Temporalmente",
+    "status": "Validated",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-227",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-226",
+    "title": "[Cambio de Nombre] Al realizar un cambio de vuelo se bloquea el cambo de nombre",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-226",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-317",
+    "title": "QKVFZ - Cambiar cabina de \"O, Q\" a \"T\" (necesita reasignación de asientos)",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-317",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-225",
+    "title": "[Cambio de vuelo] Cálculo correcto de penalizaciones y diferencia tarifaria",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-225",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-224",
+    "title": "[CAMBIO DE VUELO]Elección de fecha bloqueada",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-224",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-223",
+    "title": "[CONTACTO] No se registran los cambios en contacto",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-223",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-222",
+    "title": "CLONE - [PNR IB] Rambla no debe recuperar PNR IB",
+    "status": "READY TO DEV",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-222",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-221",
+    "title": "[PNR IB] Rambla no debe recuperar PNR IB",
+    "status": "Done",
+    "severity": "High",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-221",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-220",
+    "title": "[Cambio de vuelo] No muestra vuelos para cambiar",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-220",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-219",
+    "title": "[Cambio de vuelo] Pierde el asiento la vuelta al cambiar la ida y la vuelta P.Light - RT",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-219",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-218",
+    "title": "[Cambio de vuelo] Me permite que la vuelta sea antes que la ida",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-218",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-204",
+    "title": "[Cambio de vuelo] Se pierden los servicios adicionales (equipaje extra, asientos, maleta) tras la modificación voluntaria del vuelo OW - E.EXTRA - adt + chd - asientos + especial/ incluida comida (X2) + priority",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-204",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-202",
+    "title": "[Booking] Cuando se introduce PNR que apretando \"enter\" busque",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-202",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-201",
+    "title": "[Error cache] Al buscar un PNR sale un error de cache, si sale borrar la cache",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-201",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-200",
+    "title": "[Cambio de vuelo] No corresponde la moneda comprada en $ (original) a € que es el precio del vuelo a cambiar",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-200",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-199",
+    "title": "[Cambio de vuelo] Solo al cambiar el vuelo de vuelta, no asigna asiento",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-199",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-198",
+    "title": "[Cambio de vuelo] Al cambiar de vuelo en la pagina de Booking no muestra bien la fecha del vuelo",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-198",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-197",
+    "title": "[Seatmap] muestra una moneda en el asiento y otra del precio del asiento",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-197",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-195",
+    "title": "[Cambios de nombre] Después de hacer cambio, la reserva ya no es accesible desde Rambla",
+    "status": "Done",
+    "severity": "High",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-195",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-193",
+    "title": "Cambio de nombre",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-193",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-192",
+    "title": "[Cambios de nombre] Al cambiar nombre, si la reserva tiene una disrupción, se acepta sin confirmación",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-192",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-188",
+    "title": "[Cambio de vuelo] El calendario muestra fechas sin disponibilidad",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-188",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-187",
+    "title": "No se puede modificar fecha de ida cuando la nueva ida es posterior al vuelo de regreso temporalmente seleccionado",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-187",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-186",
+    "title": "Cambio de vuelo",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-186",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-185",
+    "title": "[PNR] RECUPERACIÓN DE RESERVAS",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-185",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-183",
+    "title": "[Fecha de nacimiento] SSR DOCS generado con código IB en reserva con vuelos LL",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-183",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-181",
+    "title": "[Ancillaries] Aparece una maleta más como pagada que no ha pagado sino que es una maleta incluida por la tarifa",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-181",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-230",
+    "title": "[PAGO] Expiración de link de pago",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-230",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-217",
+    "title": "[Cambio de vuelo] Error al cambiar el vuelo de vuelta",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-217",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-216",
+    "title": "[Cambio de vuelo] no se pone verde la ida, cuando se ha hecho una cambio de ida y vuelta a la vez",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-216",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-215",
+    "title": "[Cambio de vuelo] se pierde el asiento y el equipaje especial",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-215",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-214",
+    "title": "[Cambio de vuelo] No se ha realizado el cambio de vuelo de ida y vuelta RT - E.Extra",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-214",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-316",
+    "title": "LLRSB - Cambio de nombre en billete para PAX Catalina",
+    "status": "Done",
+    "severity": "Highest",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-316",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-213",
+    "title": "[Cambios de vuelos] Conexiones",
+    "status": "READY TO DEV",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-213",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-212",
+    "title": "[Cambio de vuelo] El input de fecha de cambio de vuelo de vuelta esta autoselecionado solo \"texto\" el dia posterior",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-212",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-211",
+    "title": "[Cambio de vuelo] Cambio de vuelo de la ida pero doble cambio de la ida en la misma petición",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-211",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-209",
+    "title": "[Ancillaries] Intento de cambio de asiento de estándar a XL sin pago",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-209",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-208",
+    "title": "[Cambio de vuelo] Se pierden ancillaries - RT - E.COMFORT",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-208",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-285",
+    "title": "JNKRT - Cambio de nombre manual",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-285",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-179",
+    "title": "[Ancillaries] Equipaje asignado a PAX, no aparece en Baggage o Payment Details",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-179",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-178",
+    "title": "[Cambios de nombre] Error 'No se puede introducir el segmento o segmentos seleccionados' al intentar hacer el cambio",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-178",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-177",
+    "title": "Mostrar matrícula y flota",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-177",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-176",
+    "title": "[Disruptions] [Voluntary Change Flight] El cambio de vuelo sin Flex muestra importe 0 y no permite completar el pago",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-176",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-175",
+    "title": "[Disruptions] [Voluntary Change Flight] Vuelos con Flex no son leidos por RAMBLA",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-175",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-174",
+    "title": "[Disruptions] [Voluntary Change Flight] La duración del vuelo a poder escoger no esta bien",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-174",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-173",
+    "title": "[Disruption] [Voluntary Change Flight] FareGroup del vuelo alternativa del mismo dia es el FareFamily",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-173",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-172",
+    "title": "[NOMBRE] El sistema debe permitir el cambio o modificación del nombre.",
+    "status": "Done",
+    "severity": "Highest",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-172",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-171",
+    "title": "[Cambios de nombre] Al cambiar nombre de PAX ADT, perdió SSR DOCS",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-171",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-170",
+    "title": "[Fecha de nacimiento] Al cambiar fecha de PAX ADT con INF, INF pierde SSR DOCS",
+    "status": "Ready for QA",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-170",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-169",
+    "title": "Error al consultar reserva 'Not found flight for coupon'",
+    "status": "Validated",
+    "severity": "Highest",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-169",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-168",
+    "title": "[Seatmap] Moneda en la selección de asientos siempre se muestra en USD",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-168",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-165",
+    "title": "Cambio de programa aún pendiente en Rambla mientras que en Resiber está HK",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-165",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-164",
+    "title": "Modificación o cambio de Nombre Vuelo LL",
+    "status": "READY TO DEV",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-164",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-163",
+    "title": "Compra de ancillareis LL",
+    "status": "Done",
+    "severity": "Highest",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-163",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-182",
+    "title": "SSR",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-182",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-162",
+    "title": "Emisión LL",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-162",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-161",
+    "title": "[Cambios de nombre] PAX se muestra con los tramos y TKTs de otro PAX mas los suyos después de hacer el cambio",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-161",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-160",
+    "title": "Error interno al consultar reserva 'Object reference not set to an instance of an object.'",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-160",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-159",
+    "title": "Error al consultar reserva \"La fecha no puede estar vacía. (Parameter 'date')\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-159",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-156",
+    "title": "[Cambios de nombre] Formato de nombre deseado no se guarda y se utiliza el de Resiber",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-156",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-155",
+    "title": "[Cambios de nombre] Pasajero se queda sin TKT después de hacer cambio de nombre",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-155",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-153",
+    "title": "Cambio de correo de contacto genera OSI incorrectamente",
+    "status": "Validated",
+    "severity": "High",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-153",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-151",
+    "title": "[Fecha Nacimiento] No se guarda el cambio de fecha de nacimiento en Infant",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-151",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-150",
+    "title": "[Ancillaries] Cambio de asiento no se confirma correctamente en Resiber",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-150",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-149",
+    "title": "[Cambios de nombre] Al cambiar el nombre de un pasajero, afecta al nombre de los demás.",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-149",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-147",
+    "title": "Error al consultar reserva 'An item with the same key has already been added.'",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-147",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-146",
+    "title": "[Resumen] Cabin y Fare de vuelo VY se muestran como 'NO DATA'",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-146",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-145",
+    "title": "[Resumen] Orden de vuelos muestra primero la vuelta en vez de la ida",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-145",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-144",
+    "title": "[Cambio de Nombre] Pérdida de género al realizar cambios de nombre conjuntos en reserva con niño",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-144",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-143",
+    "title": "[Cambio de Nombre] Cambio de nombre permitido para infante y comportamiento incorrecto al cambiar nombres de adulto e infante",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-143",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-142",
+    "title": "[Compra] Validaciones de edad para infantes y niños fallan en el flujo completo",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-142",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-141",
+    "title": "[Compra] Detalles de pago no aparecen en el correo electrónico de confirmación",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-141",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-140",
+    "title": "[Compra] Falta de limitación en la elección de ancillaries en Rambla",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-140",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-139",
+    "title": "[Compra] Falta de feedback para edad incorrecta en datos de pasajeros",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-139",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-138",
+    "title": "[Compra] Autocompletado del prefijo telefónico no funciona",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-138",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-137",
+    "title": "[Compra] Autocompletado del país de residencia no detecta correctamente el país",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-137",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-136",
+    "title": "[Compra] Selección de fecha de ida aparece duplicada en el calendario",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-136",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-135",
+    "title": "Aceptación de cambio de vuelo sólo permite aceptar",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-135",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-134",
+    "title": "[Cambios de nombre] Arrastre de Asientos",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Victor Menacho Moya",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-134",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-133",
+    "title": "[Cambios de nombre] Pedida de nombre de contacto",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-133",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-131",
+    "title": "[Ancillaries] Asientos asignados directamente en Resiber no se muestran",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-131",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-130",
+    "title": "[Seatmap] Discrepancia en la posición de las cunas y comida",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-130",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-128",
+    "title": "[Seatmap] Precio de asientos nulo",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-128",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-127",
+    "title": "[Cambio de vuelos] Vuelos en conexión",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-127",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-126",
+    "title": "[Seatmap] No permite desasignar asiento a pagar",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-126",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-123",
+    "title": "[seatmap] Rambla no muestra seatmap cabina Premium",
+    "status": "Validated",
+    "severity": "Highest",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-123",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-122",
+    "title": "No es posible comprar comida en Rambla en vuelo de ida LEVEL",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-122",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-121",
+    "title": "Vista cambio programa",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Ot Vidal",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-121",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-120",
+    "title": "[Compra] El calendario solo se despliega cuanod le doy al icono, estaría bien que fuera en todo el input",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-120",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-119",
+    "title": "[Compra] Error al proceder a la pagina de SRR",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-119",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-118",
+    "title": "[Compra] cuando hacemos el autocompletado de country no se auto seleciona",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-118",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-117",
+    "title": "[Seatmap] No se genera link de pago",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-117",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-116",
+    "title": "[Resumen] Duración de vuelo en conexión",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-116",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-115",
+    "title": "Recuperación de Reserva con Incidencia",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-115",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-114",
+    "title": "Detalle en Adyen de ventas hechas por Rambla",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-114",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-113",
+    "title": "[Summary]  - No es posible vaciar el summary",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-113",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-111",
+    "title": "Error al consultar reservas. \"The binary operator Equal is not defined for the types 'System.Guid' and 'System.String'.\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-111",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-110",
+    "title": "Error al consultar reservas. \"The binary operator Equal is not defined for the types 'System.Guid' and 'System.String'.\"",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-110",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-109",
+    "title": "Cambio de Vuelo Involuntario SIN Coste ",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-109",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-107",
+    "title": "[Seatmap] No se permite cambiar asientos a 14A y 14C en Ecom y Rambla para PNR NKFGK debido a problemas de visualización y sincronización",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-107",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-106",
+    "title": "[Seatmap] No se permite comprar asientos en Ecom y Rambla para PNR N8YNS debido a problemas con el SeatMap",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-106",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-105",
+    "title": "[Seatmap] No se permite cambiar asientos a 7J y 7L en Ecom y Rambla para PNR HM6JX",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-105",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-104",
+    "title": "[Sincro] Problema de sincronización en Ecom tras cambio de correo electrónico en Rambla para PNR K9PKS",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-104",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-103",
+    "title": "[Seatmap] Estamos actualizando tu reserva\" para PNR MBJWK",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-103",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-102",
+    "title": "[Fecha de nacimiento] : No se guarda cambio de fecha de nacimiento y género incoherente (-1) en información de pasajeros",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-102",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-101",
+    "title": "Mail Confirmación Cambios de Vuelo",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-101",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-100",
+    "title": "[Personal Page] Desincronización de fecha de nacimiento entre Rambla y la web para pasajero",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-100",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-99",
+    "title": "[Personal Page] Fecha de nacimiento modificada en Rambla no se sincroniza con la web",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-99",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-98",
+    "title": "[Ancillaries] Rambla no permite cambiar asientos y muestra discrepancias en el precio",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-98",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-97",
+    "title": "[Ancillaries] Discrepancia en la asignación de asientos comprados en la web y visualización en Rambla",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-97",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-96",
+    "title": "Rambla no muestra correctamente el estado de los tickets de la reserva",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-96",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-95",
+    "title": "[Ancillaries] Equipaje comprado en la web no registrado en el sistema",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-95",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-94",
+    "title": "[Seatmap] Asientos comprados en Rambla no asignados al pasajero",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-94",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-92",
+    "title": "Problema de Visualización del Estado de Tickets en Rambla para la Reserva LD96V",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-92",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-91",
+    "title": "Rambla No Permite Cambiar la Fecha de Nacimiento (LVL-3932)",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-91",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-90",
+    "title": "Estado Incorrecto del Ticket Mostrado en Rambla (LVL-3945)",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-90",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-89",
+    "title": "Rambla no cobra el importe correcto por asignación de asientos XL en tarifa Economy Extra",
+    "status": "Ready for QA",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-89",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-88",
+    "title": "Status billete: descripción",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-88",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-87",
+    "title": "No se muestra información de reserva",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-87",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-85",
+    "title": "[Seatmap] SeatMap cabina Premium no visible",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-85",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-83",
+    "title": "Modificación de NOMBRE de contacto",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-83",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-82",
+    "title": "Modificación de Correo electrónico ",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-82",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-81",
+    "title": "Necesidades especiales Asistencia - la elección no se registra.",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-81",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-79",
+    "title": "CHILD:  rango de edad admitido",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-79",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-78",
+    "title": "[Resumen] Fecha de Vuelo en Resumen.",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-78",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-73",
+    "title": "Vuelos disruptados: Bloqueo de servicios hasta aceptación de cambio de vuelo.",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-73",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-72",
+    "title": "[PRO] no se ver la fecha de nacimiento de PFDK8",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-72",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-71",
+    "title": "[Seatmap] Seatmap se muestra ocupado, pero no lo esta",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-71",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-62",
+    "title": "Revisar que sea el que esta en el FIGMA",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-62",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-61",
+    "title": "[Lista] Subido a SBX",
+    "status": "Done",
+    "severity": "Highest",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-61",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-60",
+    "title": "[QA][Find Flights] Hacer una busqueda y encontrar el vuelo ",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-60",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-59",
+    "title": "[QA][Change Flight] Al hacer click al boton va a buscar un nuevo vuelo",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-59",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-58",
+    "title": "[QA][Info] visualizar información del vuelo y del comprador",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-58",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-57",
+    "title": "[QA][Summary] Visualizar la información correcta",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-57",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-49",
+    "title": "[QA] [Passengers] Edit information and save information",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-49",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-69",
+    "title": "Enviar email con PDF de confirmación de reembolso",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-69",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-68",
+    "title": "Release w9/06",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-68",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-67",
+    "title": "[seatmap] Seatmap no disponible mensaje informativo más claro",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-67",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-66",
+    "title": "[Baggage] [Prod] No muestra la opción de añadir maletas/Comida en el vuelo de ida",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-66",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-65",
+    "title": "[Bag][Prod] No se muestra bien la pagina de maletas ",
+    "status": "Done",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-65",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-64",
+    "title": "[Seatmap] Cuando un pasajero tiene un asiento asignado pero el seatmap no parece sale un error",
+    "status": "Done",
+    "severity": "High",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-64",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-63",
+    "title": "Subida a SBX Rambla nuevas funcionalidades",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-63",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-56",
+    "title": "[QA][Comments] Edit and save",
+    "status": "Done",
+    "severity": "Lowest",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-56",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-55",
+    "title": "[QA][Seat Selection] Edit and save",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-55",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-54",
+    "title": "[QA][Special needs] Edit and save",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-54",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-53",
+    "title": "[QA][Conditions] Edit and save",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-53",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-52",
+    "title": "[QA] [Meals] Edit Meals and save information",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-52",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-51",
+    "title": "[QA] [Baggage] Edit Baggage and save information",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-51",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-50",
+    "title": "[QA] [Passengers] Edit Contact Details and save information",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-50",
+    "issue_type": "Task",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-46",
+    "title": "[seatmap] Ha elegido asiento y no aparece el seatmap - caso concreto",
+    "status": "Done",
+    "severity": "Low",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-46",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-44",
+    "title": "[Ancillaries] no muestra la informacion de las maletas",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-44",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-41",
+    "title": "[Pay] Error al realizar un segundo pago en el mismo pedido",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-41",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-39",
+    "title": "[Baggage] No guarda la información que se paga al recargar la página",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-39",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-36",
+    "title": "[Booking] El usuario principal, no es el ADT, si no, es el CHD",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-36",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-35",
+    "title": "Esta asociado al correo y si hacer logout, cierras la cuenta de tu correo, lo sales de la plataforma de Rambla",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-35",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-34",
+    "title": "Resto de ancilliaries de pago",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-34",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-33",
+    "title": "Cambio de nombre",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-33",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-30",
+    "title": "[Voucher] Gestión de Compras con vouchers",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Mariana Bonino",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-30",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-27",
+    "title": "Información de vuelos",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-27",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-7",
+    "title": "Baggages",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-7",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-6",
+    "title": "Passenger",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-6",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-5",
+    "title": "Info Vuelo",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-5",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-4",
+    "title": "Recuperación de Reserva",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Adrian Capote Navarro",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-4",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-3",
+    "title": "Vista panel reservas",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-3",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-37",
+    "title": "Registro de actividad",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-37",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-32",
+    "title": "CORE",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-32",
+    "issue_type": "Epic",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-31",
+    "title": "Asientos para conexiones",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-31",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-29",
+    "title": "Reembolsos/cancelaciones",
+    "status": "Validated",
+    "severity": "Medium",
+    "assignee": "Ramón Santos",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-29",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-28",
+    "title": "Vuelos en conexión",
+    "status": "In Progress",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-28",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-26",
+    "title": "Copiar reserva",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-26",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-25",
+    "title": "PNR History",
+    "status": "Done",
+    "severity": "High",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-25",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-24",
+    "title": "Split de reserva",
+    "status": "To Do",
+    "severity": "Low",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-24",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-23",
+    "title": "Emisión tarifas especiales",
+    "status": "To Do",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-23",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-22",
+    "title": "Cambios de vuelo voluntarios",
+    "status": "Done",
+    "severity": "Highest",
+    "assignee": "robert.mendoza",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-22",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-21",
+    "title": "Emisión de Reservas",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sofia Martinez Lopez",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-21",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-20",
+    "title": "Aceptación Cambios de vuelos involuntarios",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-20",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-19",
+    "title": "[Logica][Find Flights] No pueden haber más Infantes que adultos",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-19",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-17",
+    "title": "No se graban las maletas extras",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-17",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-16",
+    "title": "El botón Send Payment se queda colgado al añadir, quitar - se cambia de pagina de payment - y volve a añadir maletas ",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-16",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-15",
+    "title": "Los literales de las maletas son diferente de Figma",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-15",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-14",
+    "title": "En la pestaña Passengers falta el nombre del contacto",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-14",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-13",
+    "title": "No todos los campos se visualizan igual que el Figma (reserva 005)",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Alfredo.Ruiz",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-13",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-10",
+    "title": "[SBX] Google detecta la pagina como un sitio peligroso",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-10",
+    "issue_type": "Bug",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-9",
+    "title": "Proceso de pago",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-9",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-8",
+    "title": "Seat Selecction",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-8",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-2",
+    "title": "Vista Resumen",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-2",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  },
+  {
+    "id": "RMBL-1",
+    "title": "Login Entra ID",
+    "status": "Done",
+    "severity": "Medium",
+    "assignee": "Sin asignar",
+    "url": "https://www.helpdesk.flylevel.com/jira/browse/RMBL-1",
+    "issue_type": "Story",
+    "synced_at": "2026-05-30T02:29:07.722+00:00"
+  }
+]
