@@ -1041,6 +1041,23 @@ router.get('/', authMiddleware, async (req, res) => {
   }
 });
 
+router.patch('/:id/used', authMiddleware, async (req, res) => {
+  try {
+    const { id } = req.params;
+    const { used_in_test } = req.body;
+
+    const { error } = await supabase
+      .from('generated_pnrs')
+      .update({ used_in_test, updated_at: new Date().toISOString() })
+      .eq('id', id);
+
+    if (error) return res.status(500).json({ error: error.message });
+    res.json({ success: true, used_in_test });
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+});
+
 router.delete('/:id', authMiddleware, async (req, res) => {
   try {
     const { id } = req.params;
