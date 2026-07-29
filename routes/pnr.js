@@ -296,6 +296,7 @@ async function runBookingFlow(searchParams, fareFamily) {
     ADT: String(searchParams.adt || 1),
     CHD: String(searchParams.chd || 0),
     INL: String(searchParams.inf || 0),
+    INF: String(searchParams.inf || 0),
     r: isOneWay ? 'false' : 'true',
     mm: 'false',
     forcedCurrency: 'USD', forcedCulture: 'es', newecom: 'true',
@@ -303,6 +304,8 @@ async function runBookingFlow(searchParams, fareFamily) {
   if (searchParams.inboundDate) qs.set('dd2', searchParams.inboundDate);
 
   const searchUrl = `${SANDBOX_URL}/Flight/Select?${qs.toString()}`;
+  console.log(`[BROWSER] Search URL: ${searchUrl}`);
+  console.log(`[BROWSER] Pax: ADT=${searchParams.adt} CHD=${searchParams.chd} INF=${searchParams.inf} INL_param=${qs.get('INL')}`);
 
   const browser = await chromium.launch({
     headless: false,
@@ -371,8 +374,20 @@ async function runBookingFlow(searchParams, fareFamily) {
       } catch {}
     }
 
+    // Debug: dump page buttons and text to understand the flight select UI
+    try {
+      const btnTexts = await page.evaluate(() => {
+        return Array.from(document.querySelectorAll('button')).map(b => b.textContent.trim().substring(0, 60));
+      }).catch(() => []);
+      console.log('[BROWSER] All buttons:', JSON.stringify(btnTexts));
+      const fareText = await page.evaluate(() => (document.body.innerText || '').substring(0, 3000)).catch(() => 'N/A');
+      console.log('[BROWSER] Page text:', fareText);
+    } catch (e) {
+      console.log('[BROWSER] Debug dump error:', e.message);
+    }
+
     // Step 2-3: Select ECONOMY segments (OW/RT) and then pick requested fare family.
-    console.log('[BROWSER] Looking for ECONOMY button...');
+    console.log('[BROWSER] Looking for ECONOMY/Turista/Económica button...');
 
     const farePatternsByFamily = {
       light: /Continuar con Light/i,
@@ -388,8 +403,26 @@ async function runBookingFlow(searchParams, fareFamily) {
       for (const fam of orderedFamilies) {
         const patt = farePatternsByFamily[fam];
         if (!patt) continue;
-        const card = page.locator('div.bundle').filter({ hasText: patt }).first();
-        if (await card.count() > 0) return card;
+        // Try Playwright locators first
+        for (const sel of ['div.bundle', 'div[class*="bundle"]', 'button', 'a', '[role="button"]', 'div[class*="fare"]', 'div[class*="tarifa"]']) {
+          const card = page.locator(sel).filter({ hasText: patt }).first();
+          if (await card.count() > 0) return card;
+        }
+        // Fallback: find via evaluate (SPA content)
+        const evalCard = await page.evaluate((pattern) => {
+          const all = document.querySelectorAll('button, a, [role="button"], div, span, li');
+          const regex = new RegExp(pattern, 'i');
+          for (const el of all) {
+            if (regex.test(el.textContent.trim())) {
+              el.click();
+              return true;
+            }
+          }
+          return false;
+        }, 'Continuar con ' + fam.charAt(0).toUpperCase() + fam.slice(1));
+        if (evalCard) {
+          return { _virtual: true }; // signal that we clicked via evaluate
+        }
       }
       return null;
     };
@@ -399,55 +432,106 @@ async function runBookingFlow(searchParams, fareFamily) {
     // Select ECONOMY per segment (RT requires selecting both IDA and VUELTA).
     for (let segmentIdx = 0; segmentIdx < segmentCount; segmentIdx++) {
       let segmentClicked = false;
-      for (let attempt = 0; attempt < 5; attempt++) {
-        const economyButtons = page.locator('button').filter({ hasText: /economy/i });
-        const ecoCount = await economyButtons.count();
-        if (ecoCount === 0) {
-          await page.waitForTimeout(1200);
-          continue;
+      for (let attempt = 0; attempt < 8; attempt++) {
+        const economyEl = await page.evaluate(() => {
+          const all = document.querySelectorAll('button, a, [role="button"], div, span, label, li');
+          for (const el of all) {
+            const text = el.textContent.trim().toLowerCase();
+            if ((text.includes('economy') || text.includes('económica') || text.includes('turista')) && text.length < 30) {
+              return { tag: el.tagName, text: el.textContent.trim().substring(0, 50) };
+            }
+          }
+          return null;
+        });
+        if (economyEl) {
+          console.log('[BROWSER] Found ECONOMY element:', JSON.stringify(economyEl));
+          await page.evaluate(() => {
+            const all = document.querySelectorAll('button, a, [role="button"], div, span, label, li');
+            for (const el of all) {
+              const text = el.textContent.trim().toLowerCase();
+              if ((text.includes('economy') || text.includes('económica') || text.includes('turista')) && text.length < 30) {
+                el.click();
+                return;
+              }
+            }
+          });
+          console.log(`[BROWSER] Clicked ECONOMY via evaluate (attempt ${attempt + 1})`);
+          await page.waitForTimeout(2000);
+          segmentClicked = true;
+          break;
         }
-
-        const btnIndex = Math.min(segmentIdx, ecoCount - 1);
-        await economyButtons.nth(btnIndex).click({ force: true });
-        console.log(`[BROWSER] Clicked ECONOMY segment ${segmentIdx + 1}/${segmentCount} (button ${btnIndex + 1}/${ecoCount})`);
-        await page.waitForTimeout(1800);
-        segmentClicked = true;
-        break;
+        console.log(`[BROWSER] ECONOMY element not found (attempt ${attempt + 1}/8)`);
+        await page.waitForTimeout(1500);
       }
 
       if (!segmentClicked) {
-        throw new Error(`Could not select ECONOMY for segment ${segmentIdx + 1}/${segmentCount}`);
+        const snippet = await page.evaluate(() => document.body.innerText.substring(0, 3000)).catch(() => 'N/A');
+        console.log('[BROWSER] Page text when ECONOMY not found:', snippet);
+        const html = await page.evaluate(() => document.documentElement.outerHTML.substring(0, 10000)).catch(() => 'N/A');
+        require('fs').writeFileSync('/tmp/pnr-economy-error.html', html);
+        await page.screenshot({ path: '/tmp/pnr-economy-error.png', type: 'png' }).catch(() => {});
+        throw new Error(`Could not select ECONOMY for segment ${segmentIdx + 1}/${segmentCount}. Page text starts: ${snippet.substring(0, 300)}`);
       }
     }
 
     // Select fare family once per segment.
     for (let segmentIdx = 0; segmentIdx < segmentCount; segmentIdx++) {
       let fareCard = null;
-      for (let attempt = 0; attempt < 8; attempt++) {
+      let fareClickedViaEval = false;
+      for (let attempt = 0; attempt < 10; attempt++) {
         fareCard = await getFareCard();
+        if (fareCard && fareCard._virtual) {
+          fareClickedViaEval = true;
+          break;
+        }
         if (fareCard && await fareCard.count() > 0) break;
         console.log('[BROWSER] Fare cards not visible yet (attempt', attempt + 1, ')');
         await page.waitForTimeout(1200);
       }
 
-      if (!fareCard || await fareCard.count() === 0) {
-        const snippet = await page.evaluate(() => document.body.innerText.substring(0, 2000)).catch(() => 'N/A');
+      if (!fareCard || (fareClickedViaEval === false && await fareCard.count() === 0)) {
+        const snippet = await page.evaluate(() => document.body.innerText.substring(0, 3000)).catch(() => 'N/A');
         console.log('[BROWSER] Page text:', snippet);
+        const html = await page.evaluate(() => document.documentElement.outerHTML.substring(0, 10000)).catch(() => 'N/A');
+        require('fs').writeFileSync('/tmp/pnr-fare-error.html', html);
         await page.screenshot({ path: '/tmp/pnr-fare-error.png', type: 'png' }).catch(() => {});
-        throw new Error(`Fare card not found for segment ${segmentIdx + 1}/${segmentCount}`);
+        throw new Error(`Fare card not found for segment ${segmentIdx + 1}/${segmentCount}. Page text starts: ${snippet.substring(0, 300)}`);
       }
 
-      await fareCard.click({ force: true });
+      if (!fareClickedViaEval) {
+        await fareCard.click({ force: true });
+      }
       console.log(`[BROWSER] Fare card clicked for segment ${segmentIdx + 1}/${segmentCount}`);
       await page.waitForTimeout(1200);
     }
 
     const summaryBtnProbe = page.locator('button:has-text("Continuar"), a:has-text("Continuar")').first();
     if (await summaryBtnProbe.count() === 0) {
-      const snippet = await page.evaluate(() => document.body.innerText.substring(0, 2000)).catch(() => 'N/A');
-      console.log('[BROWSER] Page text:', snippet);
-      await page.screenshot({ path: '/tmp/pnr-fare-error.png', type: 'png' }).catch(() => {});
-      throw new Error('Fare selection finished but summary Continuar was not found');
+      // Try to find "Continuar" via evaluate before giving up
+      const evalContinuar = await page.evaluate(() => {
+        const all = document.querySelectorAll('button, a, [role="button"], span, div');
+        for (const el of all) {
+          if (/continuar/i.test(el.textContent.trim())) {
+            el.click();
+            return true;
+          }
+        }
+        return false;
+      }).catch(() => false);
+      if (evalContinuar) {
+        console.log('[BROWSER] Found Continuar via evaluate');
+      } else {
+        const snippet = await page.evaluate(() => document.body.innerText.substring(0, 3000)).catch(() => 'N/A');
+        console.log('[BROWSER] Page text at fare summary:', snippet);
+        const allClickables = await page.evaluate(() =>
+          Array.from(document.querySelectorAll('button, a, [role="button"], span, div')).filter(el => el.textContent?.trim()).map(el => el.tagName + ':' + el.textContent.trim().substring(0, 80)).join(' | ')
+        ).catch(() => 'N/A');
+        console.log('[BROWSER] All clickables:', allClickables);
+        const htmlSnapshot = await page.evaluate(() => document.documentElement.outerHTML.substring(0, 15000)).catch(() => 'N/A');
+        require('fs').writeFileSync('/tmp/pnr-summary-error.html', htmlSnapshot);
+        await page.screenshot({ path: '/tmp/pnr-fare-error.png', type: 'png' }).catch(() => {});
+        throw new Error('Fare selection finished but summary Continuar was not found');
+      }
     }
 
     // Step 4-5: Click "Continuar" and navigate to passenger with retries
@@ -470,14 +554,30 @@ async function runBookingFlow(searchParams, fareFamily) {
       await summaryBtn.click({ force: true });
       console.log(`[BROWSER] Clicked summary Continuar (attempt ${navAttempt}/3)`);
 
+      // Debug what page we landed on
+      try {
+        await page.waitForTimeout(2000);
+        const currentUrl = page.url();
+        console.log(`[BROWSER] Current URL after click: ${currentUrl}`);
+        await page.screenshot({ path: `/tmp/pnr-after-continuar-${navAttempt}.png`, type: 'png' }).catch(() => {});
+      } catch(e) {}
+
       try {
         await page.waitForURL('**/nwe/passenger/**', {
-          timeout: 15000,
+          timeout: 20000,
           waitUntil: 'domcontentloaded',
         });
         reachedPassenger = true;
         break;
       } catch (e) {
+        // Try broader URL pattern — maybe site changed the path
+        try {
+          const currentUrl = page.url();
+          if (currentUrl.includes('passenger') || currentUrl.includes('pasajero')) {
+            reachedPassenger = true;
+            break;
+          }
+        } catch {}
         if (String(e?.message || '').toLowerCase().includes('closed')) {
           throw new Error('Browser page/context closed unexpectedly while going to passenger page');
         }
@@ -502,6 +602,107 @@ async function runBookingFlow(searchParams, fareFamily) {
     } catch (e) {}
 
     // Step 6: Fill passenger form — inspect then fill
+    // DEBUG: Dump full DOM structure of passenger page for analysis
+    const passengerDebug = await page.evaluate(() => {
+      const debug = { customSelects: [], inputs: [], passengerBlocks: [], buttons: [], checkboxes: [] };
+
+      // All .custom-select containers with context
+      document.querySelectorAll('.custom-select').forEach((c, i) => {
+        const trigger = c.querySelector('button.custom-select-trigger, .custom-select-trigger');
+        const parent = c.closest('[class*="passenger"], [class*="pax"], fieldset, section, div[class]');
+        const parentLabel = parent?.querySelector('label, h2, h3, h4, span[class*="title"]')?.textContent?.trim() || '';
+        const parentClass = parent?.className || '';
+        debug.customSelects.push({
+          index: i,
+          triggerText: trigger?.textContent?.trim() || '',
+          triggerClass: trigger?.className || '',
+          parentLabel,
+          parentClass: parentClass.substring(0, 80),
+          outerHTML: c.outerHTML.substring(0, 200),
+        });
+      });
+
+      // All inputs with context
+      document.querySelectorAll('input').forEach((inp, i) => {
+        const parent = inp.closest('[class*="passenger"], [class*="pax"], fieldset, section, div[class]');
+        const label = parent?.querySelector('label')?.textContent?.trim() || '';
+        debug.inputs.push({
+          index: i,
+          type: inp.type,
+          name: inp.name,
+          placeholder: inp.placeholder,
+          id: inp.id,
+          parentLabel: label,
+          parentClass: (parent?.className || '').substring(0, 80),
+        });
+      });
+
+      // Passenger block detection — look for sections with age-group labels
+      const allText = document.body.innerText;
+      const paxPatterns = [/adulto/i, /ni[ñn]o/i, /beb[eé]/i, /infant/i, /child/i, /passenger/i, /pasajero/i];
+      document.querySelectorAll('h2, h3, h4, label, span, div').forEach(el => {
+        const text = el.textContent?.trim() || '';
+        if (paxPatterns.some(p => p.test(text)) && text.length < 60) {
+          debug.passengerBlocks.push({
+            tag: el.tagName,
+            text,
+            class: (el.className || '').substring(0, 60),
+          });
+        }
+      });
+
+      // Buttons (add passenger, remove, etc.)
+      document.querySelectorAll('button').forEach((btn, i) => {
+        const text = btn.textContent?.trim() || '';
+        if (text.length > 0 && text.length < 60) {
+          debug.buttons.push({ index: i, text, class: (btn.className || '').substring(0, 60) });
+        }
+      });
+
+      // Checkboxes
+      document.querySelectorAll('input[type="checkbox"]').forEach((cb, i) => {
+        const label = cb.closest('label')?.textContent?.trim() || '';
+        debug.checkboxes.push({ index: i, name: cb.name, id: cb.id, label: label.substring(0, 60) });
+      });
+
+      return debug;
+    });
+
+    console.log('[BROWSER-DEBUG] Passenger page DOM structure:', JSON.stringify(passengerDebug, null, 2));
+
+    // Save debug dump to disk
+    try {
+      const debugDir = '/tmp/pnr-passenger-debug';
+      if (!fs.existsSync(debugDir)) fs.mkdirSync(debugDir, { recursive: true });
+      const ts = Date.now();
+      fs.writeFileSync(`${debugDir}/passenger-dom-${ts}.json`, JSON.stringify(passengerDebug, null, 2));
+      await page.screenshot({ path: `${debugDir}/passenger-page-${ts}.png`, fullPage: true });
+      console.log(`[BROWSER-DEBUG] Saved to ${debugDir}/passenger-dom-${ts}.json`);
+    } catch (dumpErr) {
+      console.log('[BROWSER-DEBUG] Failed to save dump:', dumpErr.message);
+    }
+
+    // Wait for all passenger forms to render
+    const expectedPassengers = Math.max(1, Number(searchParams.adt || 1) + Number(searchParams.chd || 0) + Number(searchParams.inf || 0));
+    try {
+      await page.waitForFunction(
+        (n) => {
+          const inputs = document.querySelectorAll('input[placeholder]');
+          const nombreInputs = Array.from(inputs).filter(i => i.placeholder?.toLowerCase().includes('nombre'));
+          return nombreInputs.length >= n;
+        },
+        expectedPassengers,
+        { timeout: 15000 }
+      );
+      console.log(`[BROWSER] All ${expectedPassengers} passenger forms rendered`);
+    } catch (waitErr) {
+      const actualNames = await page.evaluate(() =>
+        Array.from(document.querySelectorAll('input[placeholder]'))
+          .filter(i => i.placeholder?.toLowerCase().includes('nombre')).length
+      );
+      console.log(`[BROWSER] Wait timeout: expected ${expectedPassengers} pax forms, found ${actualNames}`);
+    }
+
     const inputInfo = await page.evaluate(() =>
       Array.from(document.querySelectorAll('input')).map((inp, i) => ({
         i, type: inp.type, placeholder: inp.placeholder, value: inp.value,
@@ -677,6 +878,7 @@ async function runBookingFlow(searchParams, fareFamily) {
       } catch {}
 
       const errorText = await page.locator('body').innerText().catch(() => '');
+      console.log(`[BROWSER] Submit attempt ${submitAttempt}: error text:`, errorText.substring(0, 1000));
       console.log('[BROWSER] Passenger submit did not navigate, checking validations...');
 
       if (/elige un c[oó]digo de pa[ií]s|c[oó]digo de pa[ií]s/i.test(errorText)) {
